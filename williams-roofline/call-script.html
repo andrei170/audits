@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<title>PRIVATE talk track &middot; William, Williams Roofline</title>
+<style>
+:root{--ink:#16202b;--mut:#566573;--line:#dbe2e8;--bg:#f1f4f6;--acc:#b45309;--accd:#8a3d07;--dk:#1b2530}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header.hh{background:linear-gradient(140deg,#1b2530,#2c3a47 55%,#b45309);padding:34px 0 28px;color:#fff}
+header.hh *{color:#fff}
+.eyebrow{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#fde4c4!important;font-weight:700}
+h1{font-size:30px;line-height:1.22;margin:8px 0 10px}
+.sub{color:#eef1f4!important;font-size:15px}
+nav.hb{background:#121a22;position:sticky;top:0;z-index:9;overflow-x:auto}
+nav.hb .wrap{display:flex;gap:2px}
+nav.hb a{color:#c3ccd4;text-decoration:none;font-size:13.5px;font-weight:600;padding:12px 11px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.hb a:hover{color:#fff}nav.hb a.on{color:#fff;border-bottom-color:#f59e0b}
+section{padding:22px 0}
+.h{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#5b6670;font-weight:800;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:19px 21px;margin-bottom:11px}
+.card.bad{border-left:5px solid #b02a20}.card.warn{border-left:5px solid #c7971a}.card.good{border-left:5px solid #157a52}
+.card.note{background:#fff7ed;border-left:5px solid var(--acc)}
+.lab{font-weight:800;font-size:16px;display:block;margin-bottom:7px}
+p{margin:0 0 9px}p:last-child{margin-bottom:0}b{color:#000}a{color:var(--accd)}
+ul,ol{margin:0 0 4px;padding-left:20px}li{margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tiles>*{min-width:0}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:11px;text-decoration:none;color:inherit}
+.tile:hover{border-color:var(--acc);box-shadow:0 2px 14px rgba(180,83,9,.18)}
+.tile .t{font-weight:800;font-size:17px;margin-bottom:5px}.tile .d{color:#3f4a53;font-size:14.5px}
+.tile .m{color:var(--accd);font-size:13px;font-weight:700;margin-top:8px}
+.tile.big{background:linear-gradient(140deg,#1b2530,#2c3a47);border:0}.tile.big .t{color:#fff}.tile.big .d{color:#dfe5ea}.tile.big .m{color:#fbbf24}
+@media(max-width:700px){.tiles{grid-template-columns:1fr}}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:11px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+.kpi b{display:block;font-size:22px;line-height:1.15}.kpi span{font-size:13px;color:#5b6670}
+@media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:11px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:#1b2530;color:#fff;text-align:left;padding:9px 10px;font-size:12.5px;white-space:nowrap}
+td{border-top:1px solid var(--line);padding:9px 10px;vertical-align:top}
+tr.me td{background:#ffedd5!important;font-weight:600}
+.gb{display:inline-block;min-width:38px;text-align:center;color:#fff!important;font-weight:800;border-radius:6px;padding:3px 6px}
+.sc-hero{display:flex;gap:22px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:11px;padding:20px 22px;margin-bottom:12px;flex-wrap:wrap}
+.sc-g{font-size:64px;font-weight:900;line-height:1}.sc-s{font-size:15px;color:#5b6670}.sc-s b{font-size:22px}
+.sc-v{flex:1;min-width:240px;font-size:15px}
+.src{font-size:12.5px;color:#5b6670}
+.y{color:#157a52;font-weight:800}.n{color:#b02a20;font-weight:800}
+.shot{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.shot img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+@media(max-width:700px){.shot{grid-template-columns:1fr 1fr}}
+.step{display:flex;gap:12px;align-items:flex-start}.step>div{flex:1}
+.num{display:inline-flex;flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff!important;font-weight:900;align-items:center;justify-content:center}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:#5b6670;font-size:13px}
+footer b{display:block;color:#5b6670;margin-top:6px;font-weight:600}
+
+.say{background:#fff;border-left:4px solid #b45309;border-radius:8px;padding:12px 14px;margin:8px 0;font-size:15.5px}
+.say.ask{border-left-color:#1f5fa8;background:#eff6ff}.say.pb{border-left-color:#157a52;background:#ecfdf5}
+</style></head><body>
+<header class="hh"><div class="wrap"><div class="eyebrow">PRIVATE &middot; not linked from the hub &middot; Thursday 3 December 2026, 3:00pm UK time</div><h1>Talk track: William Allardyce, Williams Roofline Ltd</h1><div class="sub">First call &middot; Zoom &middot; goal: understand the bigger-job gap, rebuild trust after the bad agency, agree a next step</div></div></header>
+<main class="wrap"><section><div class="wrap"><div class="h">Before the call</div><div class="card note"><ul><li><b>Who:</b> William Clay Allardyce, sole director of Williams Roofline Ltd (Companies House 16003176, incorporated 7 Oct 2024, roofing). Booked by Ben. CRM tags: owner, booked. Mobile 07534 984126; the site shows 01483 967111 (a Guildford number), ask whose line that is.</li><li><b>Setter notes:</b> self-employed 6 to 7 years, company nearly 2 years old. 15 to 20 jobs a month (6 to 7 bigger plus about 10 repairs), word of mouth. Agency 'wasn't worth it', kept pushing more spend. Wants 4 to 5 more jobs a month, more bigger ones. Lukewarm: asked for info by email, 'worth exploring', 7/10.</li><li><b>Not asked yet:</b> average ticket, budget, team size, who else decides.</li><li><b>Careful:</b> his site says '15+ years of trading' and 'family-owned'. That can be true of the family or of him as a roofer; the company itself is from 2024. Do not raise it as a criticism. Ask how long he has been roofing and whether family are in the business.</li><li>Open tabs: <a href='https://andrei170.github.io/audits/williams-roofline/'>hub</a>, <a href='https://andrei170.github.io/audits/williams-roofline/audit.html'>check</a>, <a href='https://andrei170.github.io/audits/williams-roofline/competitors.html'>compared</a>, <a href='https://andrei170.github.io/audits/williams-roofline/plan.html'>plan</a>, <a href='https://andrei170.github.io/audits/williams-roofline/demo/index.html'>example</a>. Check Fathom is recording.</li></ul></div></div></section>
+<section><div class="wrap"><div class="h">1. Open (2 min)</div><div class="say">"Hi William, Andrei from AG1. Thanks for making the time. I've had a proper look at your site and how you compare locally, so I'll share that. First though, I'd like to understand the business properly. Sound okay?"</div><div class="say ask">"Before we start, is anyone else involved in decisions like this, a partner or family? Should they be on this call or the next one?"</div><div class="say ask">"And what made you say this was worth exploring?"</div></div></section>
+<section><div class="wrap"><div class="h">2. Where the business is now (8 min)</div><div class="say ask">"How long have you been roofing, and how did Williams Roofline start?"</div><div class="say ask">"Ben said 15 to 20 jobs a month, about 6 or 7 bigger ones and 10 repairs. Is that about right? What does a typical repair come to, and a typical bigger job?"</div><div class="say ask">"Where do the bigger jobs come from today? Anything from Google, Instagram, the Guild?"</div><div class="say ask">"Who's on the team? How many bigger jobs could you take on a month before you'd need more hands?"</div><div class="say pb"><b>Play it back:</b> "So you're doing around [X] jobs a month, mostly word of mouth, the bigger ones are worth around [Y], and you could handle about [Z] more. Have I got that right?"</div></div></section>
+<section><div class="wrap"><div class="h">3. The agency (5 min)</div><div class="say ask">"Tell me about the agency. What did they run, roughly what did you spend, and what did they send you each week or month?"</div><div class="say ask">"When they asked for more budget, what were they basing that on?"</div><div class="say ask">"If you tried anything again, what would have to be different for you to trust it?"</div><div class="say pb"><b>Play it back:</b> "So the problem wasn't advertising as such, it was spending without being able to see what came back. Is that fair?"</div><div class="say">Then show the check: no advert tracking on the site. "That's probably why they couldn't show you anything. Nobody could see which clicks became enquiries."</div></div></section>
+<section><div class="wrap"><div class="h">4. The goal (4 min)</div><div class="say ask">"You want 4 to 5 more jobs a month. If it worked, which would you want more of: new roofs, flat roofs, lead work, conversions?"</div><div class="say ask">"Which areas would you most like more work in?"</div><div class="say ask">"What would those extra jobs change for you this year?"</div><div class="say pb"><b>Play it back:</b> "So the target is [N] more bigger jobs a month in [areas], without repeating the agency experience. In your own words, what would make this a win in three months?"</div></div></section>
+<section><div class="wrap"><div class="h">5. Walk the hub (8 min)</div><div class="say">Check page: open on what's strong (form up top, tap-to-call, analytics, 11 reviews, Guild). Then the four gaps: tracking, bigger-job pages, Morden not named, trust in text only.</div><div class="say">Compared page: none of the 7 local Guild roofers has advert tracking; only one other shows reviews. "The gap is open."</div><div class="say">Plan: measure first, pages for bigger jobs and areas, trust on show, then a fixed budget he sets, weekly numbers, pause any day.</div><div class="say">Example page: the kind of page an advert for new and flat roofs points at, with his own photos.</div></div></section>
+<section><div class="wrap"><div class="h">6. Next step (3 min)</div><div class="say ask">"Does this feel like the right order to you?"</div><div class="say ask">"Is there anything that would stop you going ahead if the numbers made sense?"</div><div class="say">Use the standard offer sheet for pricing on the call. Never put prices in the follow-up email.</div><div class="say">Book the next call before hanging up. If someone else decides, get them on it.</div></div></section>
+<section><div class="wrap"><div class="h">Likely objections</div><div class="tw"><table><tr><th>He says</th><th>You say</th></tr><tr><td>"The last agency was a waste."</td><td>"Understood, and from the site I can see why: nothing was counting the results. We start by measuring, you see every number weekly, and you can stop any time."</td></tr><tr><td>"Word of mouth keeps me busy."</td><td>"It does, and that won&#39;t change. This is for the extra 4 to 5 jobs you said you want, especially the bigger ones word of mouth doesn&#39;t bring on demand."</td></tr><tr><td>"Just email me the info."</td><td>"Happy to, I&#39;ll send the hub link after this. What would you need to see in it to take a next step?"</td></tr><tr><td>"How much will I need to spend?"</td><td>"It depends on what a bigger job is worth to you and how many you can take. Give me those two numbers and I can tell you what&#39;s sensible."</td></tr><tr><td>"Let me think about it."</td><td>"Of course. Is it whether it would work, or the cost?" Answer that one thing.</td></tr></table></div></div></section>
+<section><div class="wrap"><div class="h">After the call</div><div class="card "><ul><li>Recap email with the hub link, no prices in the body.</li><li>Note his numbers (job values, capacity, areas) in the CRM notes.</li><li>Book the follow-up in the calendar.</li></ul></div></div></section>
+</main></body></html>
