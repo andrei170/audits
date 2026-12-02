@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<title>Adi catch-up talk track &middot; Andrei only &middot; not for sharing</title>
+<style>
+:root{--bg:#f4f5fb;--line:#dde0ee;--ind:#3b3fd9;--navy:#0b1033}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:#10142e;overflow-x:hidden;
+font:16.5px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header{background:radial-gradient(700px 300px at 90% -20%,rgba(108,112,255,.5),transparent 60%),linear-gradient(150deg,#0b1033,#1d2470);padding:28px 0 24px}
+header *{color:#fff}
+.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#b6b8ff;font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:8px 0 10px;letter-spacing:-.4px}
+.sub{color:#d3d5f3;font-size:14.5px}
+nav.hb{background:#060920;position:sticky;top:0;z-index:9;overflow-x:auto;-webkit-overflow-scrolling:touch}
+nav.hb .wrap{display:flex;gap:2px;padding:0 10px}
+nav.hb a{color:#a9add6;text-decoration:none;font-size:14px;font-weight:600;padding:14px 12px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.hb a:hover{color:#fff}nav.hb a.on{color:#fff;border-bottom-color:#6c70ff}
+section{padding:22px 0}
+.h{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#4c5374;font-weight:800;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 19px;margin-bottom:11px}
+.card.bad{border-left:5px solid #b02a20}.card.warn{border-left:5px solid #c7971a}
+.card.good{border-left:5px solid #157a52}.card.note{background:#eef0ff;border-left:5px solid var(--ind)}
+.lab{font-weight:800;font-size:16.5px;display:block;margin-bottom:7px}
+p{margin:0 0 9px}p:last-child{margin-bottom:0}
+b{color:#000}a{color:#2b2fb3}
+ul,ol{margin:0 0 4px;padding-left:20px}li{margin-bottom:7px}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 19px;margin-bottom:11px;text-decoration:none;color:inherit}
+.tile:hover{border-color:var(--ind);box-shadow:0 2px 14px rgba(59,63,217,.15)}
+.tile .t{font-weight:800;font-size:18px;color:#0b1033;margin-bottom:5px}
+.tile .d{color:#3a4064;font-size:15px}.tile .m{display:inline-block;margin-top:12px;background:var(--ind);color:#fff;font-weight:700;font-size:15px;padding:11px 16px;border-radius:10px}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:#0b1033;color:#fff;text-align:left;padding:9px 10px;font-size:12.5px;white-space:nowrap}
+td{border-top:1px solid var(--line);padding:9px 10px;vertical-align:top;min-width:120px}
+.gb{display:inline-block;min-width:34px;text-align:center;color:#fff;font-weight:800;border-radius:6px;padding:3px 6px}
+.bar{height:6px;background:#e7e9f3;border-radius:4px;margin-top:6px}.bar i{display:block;height:6px;border-radius:4px}
+.sc-hero{display:flex;gap:22px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:12px;flex-wrap:wrap}
+.sc-g{font-size:64px;font-weight:900;line-height:1}
+.sc-s{font-size:15px;color:#4c5374}.sc-s b{font-size:22px}
+.sc-v{flex:1;min-width:220px;font-size:15px}
+.row{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:9px}
+.row .top{display:flex;gap:10px;align-items:center}.row .top b{font-size:15.5px}.row .f{font-size:14.5px;color:#2e3456;margin-top:6px}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 17px;margin-bottom:9px}
+.q b{display:block;margin-bottom:3px}.q span{color:#4c5374;font-size:14.5px}
+.camp{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+.camp .hd{background:#0b1033;color:#fff;padding:14px 18px}.camp .hd b{color:#fff;font-size:17px;display:block}.camp .hd span{color:#b6b8ff;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.camp .bd{padding:14px 18px}.camp .k{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#4c5374;margin:10px 0 4px}
+.chip{display:inline-block;background:#eef0ff;border:1px solid #cfd2ff;color:#1d2170;border-radius:8px;padding:4px 9px;margin:0 6px 6px 0;font-size:13.5px}
+.chip.neg{background:#fff1f0;border-color:#f3c3be;color:#8c2118}
+.adx{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fafbff;font-size:14px}
+.adx .u{color:#1a7f3c;font-size:12.5px}.adx .hl{color:#1a0dab;font-size:16.5px;line-height:1.3;margin:2px 0 4px}
+.lp{display:inline-block;margin-top:8px;background:var(--ind);color:#fff;text-decoration:none;font-weight:700;padding:11px 15px;border-radius:10px;font-size:14.5px}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:18px 0 34px}
+footer,footer b{color:#646b8c;font-size:11.5px;line-height:1.62}
+footer b{display:block;margin-top:7px}
+@media(max-width:620px){.stk table,.stk tbody,.stk tr,.stk td{display:block;width:100%}.stk tr:first-child{display:none}.stk tr{border-top:1px solid var(--line);padding:8px 4px}.stk td{border:0;padding:3px 10px;min-width:0}.stk td:before{content:attr(data-l);display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#6b7194}h1{font-size:25px}.sc-g{font-size:50px}html,body{font-size:16px}}
+.ph{background:#fff6e6;border:1px dashed #d98a1b;color:#8a4b06;padding:1px 6px;border-radius:4px;font-size:.9em;font-weight:600}.wk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:11px;border-top:5px solid var(--ind)}.wk .when{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#4c5374}.wk .what{font-weight:800;font-size:17px;color:#0b1033;margin:3px 0 8px}.say{background:#fff;border-left:5px solid #3b3fd9;border-radius:10px;padding:12px 15px;margin:0 0 9px;font-size:16px}.say.ask{border-left-color:#157a52;background:#f2fbf6}.hl{background:#fff3c4;padding:0 4px;border-radius:3px}h2{font-size:19px;margin:26px 0 10px;color:#0b1033}small{color:#4c5374}</style></head><body>
+<header><div class="wrap">
+<div class="eyebrow">&#9888; Private: Andrei only. Linked from no page. Do not screen-share.</div>
+<h1>Adi catch-up: talk track</h1>
+<div class="sub">Thursday 3 December 2026 &middot; 5:45pm to 6:45pm UK &middot; Google Meet meet.google.com/kac-fvdi-ddt<br>
+Goal: a yes to <b>Fix + Win (&pound;2,000)</b> on the call, with the ads pilot pencilled in for early 2027. Fallback: Fix (&pound;1,500).</div>
+</div></header>
+<main class="wrap">
+
+<div class="card warn"><b>Where we are.</b> Adi pulled back from a big ads commitment. What he told you (from your account of the call, so check it with him):
+<ul>
+<li>A five-figure opportunity to promote at <b>CPHI Frankfurt in November 2027</b>.</li>
+<li>He has a pot to invest, but it is not unlimited.</li>
+<li>He built KAAP on cold outreach, and ads &quot;aren&#39;t really a thing&quot; in freight.</li>
+<li>The ROI has to make sense. <b>What he wants is certainty.</b></li>
+</ul>
+You argued the big forwarders spend heavily on ads (hundreds of ads each). He did not disagree, he just needs it to feel safe.
+The <a href="https://andrei170.github.io/audits/kaap-freight/options.html">options page</a> now leads with the smaller start: two website packages, then a 90-day pilot, with the old full plan below.</div>
+
+<div class="card note"><b>Before the call</b><ul>
+<li>&#9888; His invite still shows &quot;needs action&quot;. WhatsApp him this morning to confirm 5:45pm and send the Meet link.</li>
+<li>You have Jonathan at 5:00 to 5:30. Leave 5:30 to 5:45 clear.</li>
+<li>Open: <a href="https://andrei170.github.io/audits/kaap-freight/options.html">options.html</a> (the only page you share). Have <a href="https://andrei170.github.io/audits/kaap-freight/strategy.html">strategy.html</a> and <a href="https://andrei170.github.io/audits/kaap-freight/ads.html">ads.html</a> ready in case he asks.</li>
+<li>On your phone: tap the footer email link on kaapfreightservices.com, so you know whether it still opens the wrong address today. Only quote it if you have just seen it.</li>
+<li>Have the invoice ready to send for either website package.</li>
+<li>Check Fathom is recording.</li>
+</ul></div>
+
+<h2>1. Open (3 min)</h2>
+<div class="say">"Adi, thanks for being straight with me last time. I&#39;ve thought about what you said, the CPHI opportunity, the pot not being unlimited, and that you need certainty before you spend on ads. So I&#39;ve changed the proposal. Can I play back what I heard first, to check I&#39;ve got it right?"</div>
+<div class="say">Play it back in his words: CPHI in November 2027, a finite pot, KAAP built on cold outreach, the return has to make sense.</div>
+<div class="say ask">"Did I get that right? Anything I&#39;ve missed?" Let him correct you. Use his version from here on.</div>
+
+<h2>2. Find out what certainty means to him (7 min)</h2>
+<p><small>Do this before you show anything. Whatever he says here becomes the day-45 target and the reason to say yes.</small></p>
+<div class="say ask">"Tell me about CPHI. Are you exhibiting, sponsoring, sending people? What does the five figures cover, and when do you have to commit?"</div>
+<div class="say ask">"If we tried ads, what would you need to see after six weeks to feel it was worth carrying on? Quote requests, a booking, a cost per quote?" Write the answer down. It goes in the agreement.</div>
+<div class="say ask">"Your cold outreach: how many new contacts a week, and how many turn into a shipment?" A rough figure is enough.</div>
+<div class="say ask">"What&#39;s one regular shipper worth to you over a year, roughly?" Do not repeat his figure back on a shared screen or in writing to him.</div>
+<div class="say ask">"When you do outreach, does the prospect usually look you up on the website before replying?"</div>
+
+<h2>3. The reframe (4 min)</h2>
+<div class="say">"Here&#39;s how I&#39;d think about it. There are two separate decisions. The first is the website, and that pays off whatever you do: cold outreach, CPHI, referrals. Everyone you contact checks the site before they reply, and every CPHI contact will look you up. Right now the email link in your footer goes to another company, there&#39;s no tap-to-call and no proper quote form."</div>
+<div class="say">"The second decision is ads, and you don&#39;t need to make it today. I&#39;ve made it a small, capped test on one lane, China to UK, with a review at day 45 where you can stop. Part of my fee is only paid if the ads bring you bookings. So if it doesn&#39;t work, I earn less. That&#39;s as close to certainty as anyone honest can give you."</div>
+<div class="say ask">"Does splitting it that way make sense?"</div>
+
+<h2>4. Walk the options page (8 min) &middot; share options.html</h2>
+<table><tr><th>Show</th><th>Say</th></tr>
+<tr><td>Step 1, Fix &pound;1,500</td><td>"The things costing you enquiries today: the email link, tap-to-call, a quote button on the phone screen, a proper quote form on every page, and tracking so every enquiry is counted."</td></tr>
+<tr><td>Step 1, Fix + Win &pound;2,000</td><td>"Everything in Fix, plus the China to UK page, customs, air and sea pages, and your Google profile. The extras are the part I&#39;d point you at: an instant reply to every quote request, a review kit, three months of enquiry reports, and a CPHI page built before Frankfurt. And if you start the pilot within 90 days, the first month is free."</td></tr>
+<tr><td>Step 2, the pilot</td><td>"&pound;1,000 a month for three months, no setup fee, plus 5% of profit from bookings the ads bring in. Your existing customers and referrals never count. Ad spend goes on your own card, at a cap you set. Day 45, we check against the targets you just gave me, and you can stop."</td></tr>
+<tr><td>The summary box</td><td>"Together it&#39;s &pound;4,000 fixed over about four months, plus the share. Your CPHI money isn&#39;t touched, and you&#39;ll have real numbers long before November."</td></tr>
+<tr><td>The full plan (scroll past)</td><td>"This is still here for when it&#39;s working and you want to grow. You don&#39;t need it now."</td></tr></table>
+<p><small>&#9888; Be ready for the all-in maths: website &pound;2,000 + pilot fees &pound;2,000 + ad spend (if he follows the &pound;1,500 a month suggestion, &pound;4,500 over three months) = about &pound;8,500 over four months. Say it plainly if he asks. The ad spend is his cap to set.</small></p>
+<div class="say ask">"Which of the two website packages feels right for where KAAP is now?" Then stop talking.</div>
+
+<h2>5. Likely objections</h2>
+<table><tr><th>Adi says</th><th>You say</th></tr>
+<tr><td>&quot;Ads aren&#39;t really a thing in freight.&quot;</td><td>"For a lot of forwarders, no. But the bigger ones in your space run hundreds of ads each, which they wouldn&#39;t do if it didn&#39;t pay. That&#39;s exactly why I&#39;d test one lane small, rather than ask you to take my word for it." (When we checked in October: Cargo Force about 200, PSS about 300, Speedy Freight 92. Say &quot;in October&quot;, they will have changed.)</td></tr>
+<tr><td>&quot;I built this on cold outreach.&quot;</td><td>"Keep doing it, it works for you. The website makes your outreach work better, because everyone you contact checks it. Ads are a second line, not a replacement."</td></tr>
+<tr><td>&quot;I need certainty on the return.&quot;</td><td>"Nobody can honestly promise you bookings. What I can give you is a small test, targets you set, a stop point at day 45, and part of my fee only paid if it brings you business."</td></tr>
+<tr><td>&quot;CPHI comes first.&quot;</td><td>"Agreed. The website helps CPHI directly: the CPHI page, and a site that works when people look you up after the show. The pilot runs early next year at a capped spend, so you go into Frankfurt knowing what an enquiry costs you."</td></tr>
+<tr><td>&quot;Can I just do the website?&quot;</td><td>"Yes. That&#39;s why it&#39;s Step 1 on its own. If you start the pilot within 90 days, the first month is free, but there&#39;s no obligation."</td></tr>
+<tr><td>&quot;Can you do it cheaper?&quot;</td><td>"Fix at &pound;1,500 is the smaller option, and it fixes the things costing you enquiries now." Do not discount Fix + Win.</td></tr>
+<tr><td>&quot;How would the 5% actually work?&quot;</td><td>"Only on profit from bookings that came through the ads, tracked from the click to the quote to the booking, for 12 months per new customer. We agree how profit is worked out in writing before anything goes live."</td></tr>
+<tr><td>&quot;&pound;1,500 a month on ads is a lot.&quot;</td><td>"It&#39;s a suggestion, the cap is yours. Lower is fine, it just means fewer clicks to judge from at day 45."</td></tr>
+<tr><td>&quot;My team in India can do the website.&quot;</td><td>"They could do parts. The point is the tracking and the quote pages built so the ads and your outreach can be measured. Happy to hand it over to them afterwards."</td></tr>
+<tr><td>&quot;Let me think about it.&quot;</td><td>"Of course. Is it the website, or the ads part you&#39;re unsure about?" If it&#39;s the ads, separate them: "Then let&#39;s just do the website now and decide on the ads in the new year."</td></tr></table>
+
+<h2>6. Close (3 min)</h2>
+<div class="say">"So: Fix + Win for &pound;2,000, I start next week, and we pencil the pilot in for early next year with the first month free. Shall we go ahead?"</div>
+<p><small>If he picks Fix, take it. Do not offer a discount. If he says yes, agree on the call:</small></p>
+<div class="card"><ul>
+<li>Which package, and that the invoice goes out today.</li>
+<li>WordPress login (he offered it on an earlier call), domain and hosting access, and who manages the site now.</li>
+<li>Who at KAAP receives quote requests, so the auto-reply and the form go to the right inbox.</li>
+<li>The day-45 targets he gave you in section 2, written down for the pilot agreement.</li>
+<li>A date for the kick-off call, booked while he is on the line.</li>
+</ul></div>
+
+<h2>After the call (same day)</h2>
+<div class="card"><ul>
+<li>Invoice for the package he picked. <b>No price in the email body.</b></li>
+<li>A short recap email with the next steps and the options page link.</li>
+<li>Kick-off call in the calendar.</li>
+<li>If he said not yet: agree a date to check back, and leave the options page as it is.</li>
+</ul></div>
+
+<h2>Never say or show</h2>
+<div class="card bad"><ul>
+<li>Any of his figures (margins, volumes, revenue, shipper value) on a shared screen or in writing.</li>
+<li>Any forecast of leads, cost per quote or bookings, or any promise of results.</li>
+<li>This page on a shared screen.</li>
+</ul></div>
+</main>
+<footer><div class="wrap">Prepared by Andrei Givero &middot; AG1 Consulting &middot; 2 December 2026, for the catch-up with Adi (Aditya Chogle), KAAP Freight Services Ltd,
+on Thursday 3 December 2026, 5:45pm UK. Adi&#39;s concerns come from your account of the last call, not a recording: check them with him.
+Competitor ad counts were read in October 2026 and will have changed.</div></footer></body></html>
