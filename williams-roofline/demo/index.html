@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<title>Example: new and flat roofs &middot; Williams Roofline (demonstration)</title>
+<style>
+:root{--ink:#16202b;--mut:#566573;--line:#dbe2e8;--bg:#f1f4f6;--acc:#b45309;--accd:#8a3d07;--dk:#1b2530}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header.hh{background:linear-gradient(140deg,#1b2530,#2c3a47 55%,#b45309);padding:34px 0 28px;color:#fff}
+header.hh *{color:#fff}
+.eyebrow{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#fde4c4!important;font-weight:700}
+h1{font-size:30px;line-height:1.22;margin:8px 0 10px}
+.sub{color:#eef1f4!important;font-size:15px}
+nav.hb{background:#121a22;position:sticky;top:0;z-index:9;overflow-x:auto}
+nav.hb .wrap{display:flex;gap:2px}
+nav.hb a{color:#c3ccd4;text-decoration:none;font-size:13.5px;font-weight:600;padding:12px 11px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.hb a:hover{color:#fff}nav.hb a.on{color:#fff;border-bottom-color:#f59e0b}
+section{padding:22px 0}
+.h{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#5b6670;font-weight:800;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:19px 21px;margin-bottom:11px}
+.card.bad{border-left:5px solid #b02a20}.card.warn{border-left:5px solid #c7971a}.card.good{border-left:5px solid #157a52}
+.card.note{background:#fff7ed;border-left:5px solid var(--acc)}
+.lab{font-weight:800;font-size:16px;display:block;margin-bottom:7px}
+p{margin:0 0 9px}p:last-child{margin-bottom:0}b{color:#000}a{color:var(--accd)}
+ul,ol{margin:0 0 4px;padding-left:20px}li{margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tiles>*{min-width:0}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:11px;text-decoration:none;color:inherit}
+.tile:hover{border-color:var(--acc);box-shadow:0 2px 14px rgba(180,83,9,.18)}
+.tile .t{font-weight:800;font-size:17px;margin-bottom:5px}.tile .d{color:#3f4a53;font-size:14.5px}
+.tile .m{color:var(--accd);font-size:13px;font-weight:700;margin-top:8px}
+.tile.big{background:linear-gradient(140deg,#1b2530,#2c3a47);border:0}.tile.big .t{color:#fff}.tile.big .d{color:#dfe5ea}.tile.big .m{color:#fbbf24}
+@media(max-width:700px){.tiles{grid-template-columns:1fr}}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:11px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+.kpi b{display:block;font-size:22px;line-height:1.15}.kpi span{font-size:13px;color:#5b6670}
+@media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:11px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:#1b2530;color:#fff;text-align:left;padding:9px 10px;font-size:12.5px;white-space:nowrap}
+td{border-top:1px solid var(--line);padding:9px 10px;vertical-align:top}
+tr.me td{background:#ffedd5!important;font-weight:600}
+.gb{display:inline-block;min-width:38px;text-align:center;color:#fff!important;font-weight:800;border-radius:6px;padding:3px 6px}
+.sc-hero{display:flex;gap:22px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:11px;padding:20px 22px;margin-bottom:12px;flex-wrap:wrap}
+.sc-g{font-size:64px;font-weight:900;line-height:1}.sc-s{font-size:15px;color:#5b6670}.sc-s b{font-size:22px}
+.sc-v{flex:1;min-width:240px;font-size:15px}
+.src{font-size:12.5px;color:#5b6670}
+.y{color:#157a52;font-weight:800}.n{color:#b02a20;font-weight:800}
+.shot{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.shot img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+@media(max-width:700px){.shot{grid-template-columns:1fr 1fr}}
+.step{display:flex;gap:12px;align-items:flex-start}.step>div{flex:1}
+.num{display:inline-flex;flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff!important;font-weight:900;align-items:center;justify-content:center}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:#5b6670;font-size:13px}
+footer b{display:block;color:#5b6670;margin-top:6px;font-weight:600}
+
+.dbar{background:#fef3c7;color:#713f12;text-align:center;font-size:13px;font-weight:700;padding:8px 12px}
+.dhero{background:linear-gradient(120deg,rgba(17,24,32,.88),rgba(17,24,32,.6)),url('https://williamsrooflineltd.com/wp-content/uploads/2026/07/IMG_3176-scaled.jpeg') center/cover;color:#fff;padding:36px 0}
+.dhero *{color:#fff}.dgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:start}
+@media(max-width:760px){.dgrid{grid-template-columns:1fr}}
+.form{background:#fff;border-radius:12px;padding:18px;color:var(--ink)}.form *{color:var(--ink)}
+.form label{display:block;font-size:13px;font-weight:700;margin:8px 0 4px}.form input,.form select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:15px}
+.form button{width:100%;margin-top:12px;background:#b45309;color:#fff!important;border:0;border-radius:8px;padding:13px;font-size:16px;font-weight:800}
+.ph{background:#fff7ed;border:1px dashed #b45309;border-radius:8px;padding:10px 12px;font-size:14px;color:#7c2d12}
+</style></head><body>
+<div class="dbar">DEMONSTRATION SITE prepared by AG1 Consulting for Williams Roofline Ltd. Not a live page; the form does not send anything.</div><nav class="hb"><div class="wrap"><a href="../index.html">Start here</a><a href="../audit.html">Website check</a><a href="../competitors.html">Local roofers compared</a><a href="../plan.html">The plan for bigger jobs</a><a href="../demo/index.html" class="on">Example page</a></div></nav><div class="dhero"><div class="wrap dgrid"><div><div class="eyebrow">Morden &middot; Sutton &middot; Wimbledon &middot; Epsom &middot; North Surrey</div><h1>New roofs and flat roof replacements, done properly by a local roofer</h1><p>Pitched roofs in tile and slate, three-layer felt and asphalt flat roofs, and lead work, from a Guild of Master Craftsmen member with 11 Google reviews.</p><p><b>Free written quote, no obligation.</b></p></div><form class="form" onsubmit="return false"><b>Get your free roof quote</b><label>What do you need?</label><select><option>New pitched roof</option><option>Flat roof replacement</option><option>Lead work</option><option>Rooflight or conversion</option><option>Something else</option></select><label>Your postcode</label><input placeholder="e.g. SM4"><label>Your name</label><input><label>Phone number</label><input type="tel"><button type="button">Request my quote</button><p class="src" style="margin-top:8px">Demonstration only. This form is not connected.</p></form></div></div><section><div class="wrap"><div class="h">Recent work</div><div class="shot"><img src="https://williamsrooflineltd.com/wp-content/uploads/2026/07/IMG_3176-scaled.jpeg" alt="Roofing work by Williams Roofline" loading="lazy"><img src="https://williamsrooflineltd.com/wp-content/uploads/2026/07/IMG_3186-scaled.jpeg" alt="Roofing work by Williams Roofline" loading="lazy"><img src="https://williamsrooflineltd.com/wp-content/uploads/elementor/thumbs/IMG_2449-scaled-rma396ts03tk8qz4gef6cgy27numl9mf2s48sfrc80.jpeg" alt="Roofing work by Williams Roofline" loading="lazy"><img src="https://williamsrooflineltd.com/wp-content/uploads/elementor/thumbs/IMG_2623-scaled-rqrzr3sgodoj314jhb1wo4qsg8mbp8yogn0ltys6g0.jpeg" alt="Roofing work by Williams Roofline" loading="lazy"></div><p class="src">Photos taken from williamsrooflineltd.com. Job descriptions to be written with William.</p></div></section>
+<section><div class="wrap"><div class="h">Why homeowners choose us</div><div class="tiles"><div class="card "><span class='lab'>Guild of Master Craftsmen member</span><p>Assessed member since May 2025.</p></div><div class="card "><span class='lab'>Fully insured</span><p>Public liability cover, as stated on our website.</p></div><div class="card "><span class='lab'>11 Google reviews</span><div class='ph'>Placeholder: your live Google reviews display here.</div></div><div class="card "><span class='lab'>Workmanship cover</span><div class='ph'>Placeholder: confirm the warranty terms with William before any live use.</div></div></div></div></section>
+<section><div class="wrap"><div class="h">Areas we cover</div><div class="card "><p>Morden, Sutton, Wimbledon, Mitcham, Epsom, Kingston and North Surrey.</p><div class='ph'>Placeholder: confirm the exact areas with William.</div></div></div></section>
+<div class="dbar">DEMONSTRATION SITE. Not affiliated with any live advertising. Prepared for discussion on our call.</div></body></html>
