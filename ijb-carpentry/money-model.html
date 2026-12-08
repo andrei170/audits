@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<title>The money model &middot; IJB Carpentry &middot; AG1 Consulting</title>
+<style>
+:root{--bg:#f3f6f8;--line:#dbe3e9;--ink:#13202a;--acc:#1f3b5c;--accd:#152a42;--red:#c62d2d}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.hh{background:linear-gradient(140deg,#0b131c,#14202e 55%,#1f3b5c);padding:30px 0 26px}
+header.hh *{color:#fff}
+.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#ecd3a8!important;font-weight:700}
+h1{font-size:30px;line-height:1.22;margin:8px 0 10px;letter-spacing:-.4px}
+.sub{color:#e1e6ec!important;font-size:14.5px}
+nav.hb{background:#0b131c;position:sticky;top:0;z-index:9;overflow-x:auto}
+nav.hb .wrap{display:flex;gap:2px;padding:0 16px}
+nav.hb a{color:#b9c7d0;text-decoration:none;font-size:13.5px;font-weight:600;padding:12px 11px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.hb a:hover{color:#fff}nav.hb a.on{color:#fff;border-bottom-color:#d4a464}
+section{padding:24px 0}
+.h{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#56636d;font-weight:800;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:19px 21px;margin-bottom:11px}
+.card.bad{border-left:5px solid #b02a20}.card.warn{border-left:5px solid #c7971a}.card.good{border-left:5px solid #157a52}
+.card.note{background:#f3f5f8;border-left:5px solid var(--acc)}.card.priv{background:#fff7e6;border-left:5px solid #b45309}
+.lab{font-weight:800;font-size:16px;display:block;margin-bottom:7px}
+p{margin:0 0 9px}p:last-child{margin-bottom:0}b{color:#000}a{color:var(--accd)}
+ul,ol{margin:0 0 4px;padding-left:20px}li{margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tiles>*{min-width:0}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:11px;text-decoration:none;color:inherit}
+.tile:hover{border-color:var(--acc);box-shadow:0 2px 14px rgba(31,59,92,.18)}
+.tile .t{font-weight:800;font-size:17px;color:#0b131c;margin-bottom:5px}.tile .d{color:#3b4852;font-size:14.5px}
+.tile .m{color:var(--accd);font-size:13px;font-weight:700;margin-top:8px}
+.tile.big{background:linear-gradient(140deg,#0b131c,#14202e);border:0}.tile.big .t{color:#fff}.tile.big .d{color:#d6dde6}.tile.big .m{color:#ecd3a8}
+@media(max-width:700px){.tiles{grid-template-columns:1fr}}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:11px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+.kpi b{display:block;font-size:26px;line-height:1.1;color:#0b131c}.kpi span{font-size:13px;color:#56636d}
+@media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:11px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:#0b131c;color:#fff;text-align:left;padding:9px 10px;font-size:12.5px;white-space:nowrap}
+td{border-top:1px solid var(--line);padding:9px 10px;vertical-align:top}
+tr.me td{background:#eef2f6!important;font-weight:600}
+.gb{display:inline-block;min-width:38px;text-align:center;color:#fff!important;font-weight:800;border-radius:6px;padding:3px 6px}
+.bar{height:7px;background:#e6ebef!important;border-radius:4px;margin-top:6px}.bar i{display:block;height:7px;border-radius:4px}
+.sc-hero{display:flex;gap:22px;align-items:center;background:#fff!important;border:1px solid var(--line);border-radius:11px;padding:20px 22px;margin-bottom:12px;flex-wrap:wrap}
+.sc-g{font-size:64px;font-weight:900;line-height:1}
+.sc-s{font-size:15px;color:#56636d!important}.sc-s b{font-size:22px;color:#000!important}
+.sc-v{flex:1;min-width:240px;font-size:15px;color:#13202a!important}
+.proj{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:#fff!important;border:1px dashed #1f3b5c;border-radius:11px;padding:16px 20px;margin-bottom:12px}
+.proj .arrow{font-size:28px;color:#1f3b5c!important}
+.q{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 18px;margin-bottom:9px}.q b{display:block}
+.src{font-size:12.5px;color:#56636d}
+.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:#1f3b5c;color:#fff!important;font-weight:900;align-items:center;justify-content:center;margin-right:8px}
+.shot{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.shot img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+@media(max-width:700px){.shot{grid-template-columns:1fr 1fr}}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:18px 0 34px}
+footer,footer b{color:#66727b;font-size:11.5px;line-height:1.62}footer b{display:block;margin-top:7px}
+@media(max-width:620px){h1{font-size:24px}.sc-g{font-size:48px}th{white-space:normal}table{font-size:13px}td,th{padding:7px 8px}.card{padding:16px 15px}}
+.sc-hero{flex-wrap:wrap}.proj{flex-wrap:wrap}@media(max-width:700px){.tw{overflow-x:auto}}</style></head>
+<body>
+<header class="hh"><div class="wrap"><div class="eyebrow">Updated 8 December 2026 &middot; for our call on Friday 11 December, 5:30pm UK time</div><h1>The money model: how the new construction company wins jobs, pays for itself and stands out.</h1>
+<div class="sub">For Ieuan and Korea &middot; extensions, kitchen refurbs and renovations across East Kent &middot; AG1 Consulting</div></div></header>
+<nav class="hb"><div class="wrap"><a href="assets.html">Start here</a><a href="index.html">The audit</a><a href="index.html#scorecard">Scorecard</a><a href="competitors.html">Competitors and hiring</a><a href="plan.html">The hiring plan</a><a href="money-model.html" class="on">The money model</a><a href="agenda.html">The call</a><a href="https://andrei170.github.io/ijb-carpentry-demo/">Demo careers page</a></div></nav>
+
+<section><div class="wrap">
+<div class="h">Start here</div>
+<div class="card note"><span class="lab">What this page is</span>
+<p>On Tuesday you asked for a blueprint: the steps that get a construction company going properly, that you can learn and run yourselves, and that you could pick up and take to Wales, Scotland or Texas. This is our first draft of it, built on what you told us and on Alex Hormozi&rsquo;s two frameworks for exactly this: <b>money models</b> (the order you offer things in, so every customer pays for the next one) and <b>how to stand out when you sell what everyone else sells</b>.</p>
+<p>It is a working document for Friday. Every number in it is either yours (marked <b>you said</b>) or an example to test (marked <b>example</b>). Nothing here is a quote from us, and nothing is priced.</p></div>
+
+<div class="kpis">
+<div class="kpi"><b>&pound;100k+</b><span>profit goal for the construction side (you said)</span></div>
+<div class="kpi"><b>&pound;30k to &pound;100k</b><span>job size you want (you said)</span></div>
+<div class="kpi"><b>2 at once</b><span>ideal number of live jobs, 3 doable (you said)</span></div>
+<div class="kpi"><b>&pound;25k to &pound;30k</b><span>cash you can put into materials before a stage payment (you said)</span></div>
+</div>
+
+<div class="tiles">
+<a class="tile" href="#numbers"><div class="t">1. The numbers</div><div class="d">Your goal worked back to jobs, enquiries and cash.</div></a>
+<a class="tile" href="#model"><div class="t">2. The money model</div><div class="d">Four stages of offers, built for a builder, not a gym.</div></a>
+<a class="tile" href="#standout"><div class="t">3. Better than the rest</div><div class="d">Faster, peace of mind, easier. Never cheapest.</div></a>
+<a class="tile" href="#packages"><div class="t">4. Your packages</div><div class="d">Named offers a homeowner can say yes to.</div></a>
+<a class="tile" href="#plan"><div class="t">5. The first 90 days</div><div class="d">What to set up, in what order, and who does it.</div></a>
+<a class="tile" href="#travel"><div class="t">6. A model that travels</div><div class="d">What stays the same in Kent, Wales or Texas.</div></a>
+<a class="tile" href="#examples"><div class="t">7. Real examples</div><div class="d">What Hormozi told a roofer, a cleaning firm, a moving company and others.</div></a>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="h">Where you are starting from (you said, on 8 December)</div>
+<div class="tw"><table>
+<tr><th>Today</th><th>What it means for the plan</th></tr>
+<tr><td>IJB turns over about <b>&pound;150k</b> with about <b>&pound;64k to &pound;65k profit</b>. About 75 to 80% is labour-only work for one building contractor.</td><td>Good margins, but most of your income depends on one contractor. The construction company spreads that risk.</td></tr>
+<tr><td>Carpentry is at about <b>90% capacity</b>, booked to around April.</td><td>The construction company cannot depend on you being on the tools every day. Hiring one finish carpenter frees you to run jobs.</td></tr>
+<tr><td>All work comes from <b>word of mouth</b>, about <b>3 to 4 enquiries a month</b>, and you win about <b>6 or 7 in 10</b>.</td><td>Your reputation converts. What is missing is a way for strangers to find you and trust you as quickly as people who already know you.</td></tr>
+<tr><td>You paid about <b>&pound;200 to &pound;250 a month</b> for social media posts and got no enquiries. You have never run adverts.</td><td>Posts are not adverts. Posting keeps a page alive; adverts put an offer in front of people who are ready to buy.</td></tr>
+<tr><td>You already price jobs fast with your own AI set-up, log every day&rsquo;s work and invoice from it.</td><td>This is a genuine edge: speed and paperwork are where most builders are weakest. The plan leans on it.</td></tr>
+<tr><td>You invoice <b>20% on day one</b> when materials arrive, agreed in advance.</td><td>This is already the heart of a good money model: the customer funds the job from the first day.</td></tr>
+<tr><td>Korea is a business analyst: systems, admin and organisation. You are site, people and finish.</td><td>The plan splits every step into &ldquo;Ieuan&rdquo;, &ldquo;Korea&rdquo; and &ldquo;together&rdquo;.</td></tr>
+</table></div>
+</div></section>
+
+<section id="numbers"><div class="wrap">
+<div class="h">1. The numbers: your goal, worked backwards</div>
+<div class="card"><span class="lab">From &pound;100k profit to the number of jobs</span>
+<div class="tw"><table>
+<tr><th>Step</th><th>Working</th><th>Result</th></tr>
+<tr><td>Profit goal</td><td>You said</td><td><b>&pound;100,000 a year</b></td></tr>
+<tr><td>Margin</td><td>You said 20 to 25% on construction jobs</td><td>&nbsp;</td></tr>
+<tr><td>Turnover needed</td><td>&pound;100k &divide; 25% = &pound;400k &middot; &pound;100k &divide; 20% = &pound;500k</td><td><b>&pound;400k to &pound;500k</b></td></tr>
+<tr><td>Jobs a year</td><td>At an average of &pound;60k to &pound;80k a job</td><td><b>6 to 8 jobs</b></td></tr>
+<tr><td>Jobs at once</td><td>Each job 3 to 4 months (you said), 2 running at a time</td><td>About 6 to 8 job slots a year: it fits</td></tr>
+</table></div>
+<p class="src">You agreed these figures on the call. They are the target to plan around, not a forecast.</p></div>
+
+<div class="card"><span class="lab">From jobs to enquiries</span>
+<div class="tw"><table>
+<tr><th>Step</th><th>Working (example: test it)</th><th>Result</th></tr>
+<tr><td>Jobs needed from people who do not know you</td><td>Assume most of the 6 to 8 must come from new customers at first</td><td>6 to 8 jobs</td></tr>
+<tr><td>Win rate with strangers</td><td>Lower than your 6 or 7 in 10. Plan on 1 in 4 until you know</td><td>&nbsp;</td></tr>
+<tr><td>Surveys and quotes needed</td><td>6 to 8 &times; 4</td><td><b>24 to 32 a year</b></td></tr>
+<tr><td>Extra enquiries a month</td><td>Allow some enquiries that never book a survey</td><td><b>About 3 to 4 a month on top of word of mouth</b></td></tr>
+</table></div>
+<p>This is a small, steady target, not a flood. It matches what you said about not going all in.</p></div>
+
+<div class="card"><span class="lab">Cash: the test every job must pass</span>
+<p>Hormozi&rsquo;s rule for a money model is that the cash a customer brings in during their first 30 days should cover what it cost to win them <b>and</b> what it costs to serve them in that time. Then every customer pays for the next one and the business never needs outside money to grow.</p>
+<p>For a builder it translates to: <b>the deposit, the day-one payment and the first stage payment must cover the cost of winning that job plus the materials you buy up front.</b> Example on a &pound;70k kitchen and extension:</p>
+<div class="tw"><table>
+<tr><th>Cash in (first 30 days)</th><th>Example</th><th>Cash out (first 30 days)</th><th>Example</th></tr>
+<tr><td>Paid survey and design fee</td><td>&pound;350</td><td>Cost of the adverts to win this one job</td><td>&pound;500 to &pound;1,500</td></tr>
+<tr><td>Day-one payment (20%, as you do now)</td><td>&pound;14,000</td><td>First materials and steels</td><td>&pound;10,000 to &pound;15,000</td></tr>
+<tr><td>First stage payment (e.g. at structure)</td><td>&pound;14,000</td><td>Labour and subcontractors, first month</td><td>&pound;8,000 to &pound;12,000</td></tr>
+<tr><td><b>Total in</b></td><td><b>about &pound;28,000</b></td><td><b>Total out</b></td><td><b>about &pound;19,000 to &pound;28,000</b></td></tr>
+</table></div>
+<p class="src">Every figure in this table except the 20% day-one payment is an example to replace with your own. The point is the test: if cash out beats cash in during month one, change the payment stages before you change anything else.</p>
+<p><b>With 2 jobs at once and a &pound;25k to &pound;30k buffer, this structure lets you run both without your own money ever being the thing that funds the work.</b></p></div>
+</div></section>
+
+<section id="model"><div class="wrap">
+<div class="h">2. The money model: four stages of offers</div>
+<div class="card note"><p>Hormozi&rsquo;s point: most businesses have one offer, so they only make money one way. A money model is <b>a sequence of offers</b>, each one made at the moment the customer&rsquo;s next problem shows up, so it feels like good service rather than selling. There are four stages:</p>
+<ol><li><b>Attraction</b>: turn strangers into customers.</li><li><b>Upsell</b>: solve the next problem straight away.</li><li><b>Downsell</b>: turn a &ldquo;no&rdquo; into a smaller &ldquo;yes&rdquo;.</li><li><b>Continuity</b>: keep the relationship, and the income, going.</li></ol>
+<p>His examples are gyms and shops, so below we have translated each offer type to an East Kent builder. You will not use all of them. He recommends starting with <b>one</b> attraction offer and getting it working before adding the next.</p></div>
+
+<div class="card good"><span class="lab"><span class="num">1</span>Attraction: getting the right homeowners to book</span>
+<div class="tw"><table>
+<tr><th>Hormozi offer</th><th>How it works</th><th>What it looks like for you</th><th>Our view</th></tr>
+<tr><td><b>Win your money back</b></td><td>The customer pays up front and earns it back as credit when they go ahead.</td><td><b>A paid &ldquo;Plan and Price&rdquo; visit.</b> A survey, a measured sketch, your fixed-price quote and a written programme, for a set fee (example: &pound;250 to &pound;500). The full fee comes off the build if they go ahead.</td><td>&#11088; <b>Start here.</b> It filters out people collecting free quotes, pays for your time, and your AI pricing means you can deliver it fast.</td></tr>
+<tr><td><b>Decoy offer</b></td><td>Put a basic free option next to the premium one, so the question becomes &ldquo;which one?&rdquo;</td><td>A free <b>ballpark range</b> from photos and a phone call, next to the paid Plan and Price visit with a fixed price.</td><td>&#11088; Pairs with the one above. Most serious homeowners pick the fixed price.</td></tr>
+<tr><td><b>Buy X, get Y free</b></td><td>Give something free instead of a discount. Free beats an equal discount.</td><td><b>Book an extension or kitchen and get a piece of bespoke joinery free</b>: an under-stairs storage unit, a media wall or built-in shelving. High value to them, your own trade, and your cost is mainly your time.</td><td>&#11088; Strong. Uses the thing no general builder can match: your carpentry.</td></tr>
+<tr><td><b>Giveaway</b></td><td>Advertise one big prize, announce the winner, then offer everyone who entered a smaller version.</td><td>&ldquo;Win a free Plan and Price visit and &pound;2,000 off your build.&rdquo; Everyone else is offered the visit at a reduced fee.</td><td>Good for a burst of enquiries in spring. Check prize-draw rules first.</td></tr>
+<tr><td><b>Pay less now or pay more later</b></td><td>Pay up front for a better deal, or pay later at full price.</td><td><b>Book your slot now at this year&rsquo;s price</b> with a deposit, or wait and take the price on the day you book.</td><td>Useful in winter for filling spring and summer slots.</td></tr>
+</table></div></div>
+
+<div class="card good"><span class="lab"><span class="num">2</span>Upsell: the next problem, solved on the spot</span>
+<div class="tw"><table>
+<tr><th>Hormozi offer</th><th>How it works</th><th>What it looks like for you</th></tr>
+<tr><td><b>Classic upsell</b></td><td>&ldquo;You can&rsquo;t have X without Y.&rdquo;</td><td>A new kitchen needs new flooring, lighting and decorating. A knock-through needs new doors and skirting. An extension needs the room beyond it to match. Offer each at the survey, priced in the same quote.</td></tr>
+<tr><td><b>Menu upsell</b></td><td>Talk them out of what they don&rsquo;t need, prescribe what they do, give an A or B choice.</td><td>&ldquo;You don&rsquo;t need new units in the utility, they&rsquo;re fine. You do want the steel upgraded so you can lose that wall. Oak or painted for the built-ins?&rdquo; Talking someone out of spending money is what makes them trust the rest.</td></tr>
+<tr><td><b>Anchor upsell</b></td><td>Show the top option first, then the main one.</td><td>Show the <b>Premium</b> package first (design, every finish, bespoke joinery, the written price cap and aftercare), then the <b>Standard</b> package. Most people buy the middle, and some buy the top.</td></tr>
+<tr><td><b>Rollover upsell</b></td><td>Credit what they have already spent towards something bigger.</td><td>Past customers: &ldquo;What you spent on your kitchen counts towards the extension.&rdquo; Customers unhappy with another builder: &ldquo;We&rsquo;ll take over and put your survey fee towards finishing it properly.&rdquo;</td></tr>
+</table></div>
+<p class="src">Your carpentry company is the upsell engine: every construction job is a chance to sell built-ins, wardrobes, oak frames, garden rooms and floors that IJB then does.</p></div>
+
+<div class="card warn"><span class="lab"><span class="num">3</span>Downsell: turning a &ldquo;no&rdquo; into a smaller &ldquo;yes&rdquo;</span>
+<p>Hormozi&rsquo;s rule: never drop the price of the same thing. Change the <b>payment terms</b> or the <b>features</b> instead.</p>
+<div class="tw"><table>
+<tr><th>Hormozi offer</th><th>What it looks like for you</th></tr>
+<tr><td><b>Payment plan</b></td><td>More stages, spread across the job. Or homeowner finance through a regulated finance partner, which you would introduce and not provide yourself.</td></tr>
+<tr><td><b>Phase it</b> (a payment-plan cousin)</td><td>&ldquo;Do the kitchen and steels this spring, the extension next year.&rdquo; Same project, split into two jobs.</td></tr>
+<tr><td><b>Feature downsell</b></td><td>A <b>&ldquo;Build Only&rdquo;</b> option: you do the structure, steels, carpentry and making good; they choose and buy the kitchen and handle decorating. Less money, less work for you, still a profitable job.</td></tr>
+<tr><td><b>Smaller first job</b> (instead of a trial)</td><td>One room now. If they love it, the extension follows.</td></tr>
+</table></div></div>
+
+<div class="card"><span class="lab"><span class="num">4</span>Continuity: keeping the relationship going after handover</span>
+<p>Builders rarely do this, which is why it is worth doing. Hormozi&rsquo;s point is that keeping a customer is cheaper than finding a new one.</p>
+<ul>
+<li><b>Aftercare, included:</b> a 3-month and 12-month return visit to adjust doors, fill settlement cracks and check everything. It costs a morning and produces reviews, referrals and the next job.</li>
+<li><b>Home care plan (continuity offer):</b> after year one, a small yearly plan: priority booking, an annual check, a set number of hours of small jobs. Hormozi&rsquo;s version is the <b>continuity bonus</b>: join the plan and get the 12-month visit free.</li>
+<li><b>Referral reward:</b> a gift or credit for every referral that turns into a build. Most of your work already comes this way; this simply rewards it.</li>
+<li><b>The next project list:</b> at handover, ask what is next (loft, garden room, bathroom). Write it down, and follow up in 6 months.</li>
+</ul></div>
+
+<div class="card note"><span class="lab">Hormozi&rsquo;s order for building it</span>
+<ol><li>Get customers reliably (one attraction offer).</li><li>Make each customer pay for themselves (the cash test above).</li><li>Make them pay for the next customer (upsells and downsells).</li><li>Make them worth more over time (continuity, referrals).</li><li>Only then spend more on adverts.</li></ol>
+<p class="src">His line: &ldquo;Simple scales, fancy fails.&rdquo; Two packages and one attraction offer, done properly, beat ten ideas half done.</p></div>
+</div></section>
+
+<section id="standout"><div class="wrap">
+<div class="h">3. Better than the rest: how not to be a commodity</div>
+<div class="card bad"><span class="lab">The problem with selling building work</span>
+<p>To a homeowner, most builders look the same, so they compare on price. Hormozi&rsquo;s view: you can be the cheapest or the best value, and the middle (a bit better than average at an average price) is where small firms make the least money. You should never try to be the cheapest. Your whole business is built on the finish (&ldquo;Quality means everything&rdquo;, as your website says), and that sells on value.</p>
+<p>His tool for this is the <b>value equation</b>. A homeowner values your offer more when:</p>
+<ul><li>the <b>result</b> is bigger (the finished room, the home they wanted, the value it adds);</li><li>they are more <b>certain</b> they will get it;</li><li>it arrives <b>sooner</b>;</li><li>it takes less of their <b>effort and worry</b>.</li></ul>
+<p>Every builder offers roughly the same result, so you win on the other three. Hormozi says you only need to clearly beat everyone on one of them.</p></div>
+
+<div class="card good"><span class="lab"><span class="num">1</span>Be faster</span>
+<p>Hormozi&rsquo;s line is &ldquo;fast beats free&rdquo;. Most builders take weeks to send a quote and then slip on start dates. Speed comes from process, not from working longer hours:</p>
+<ul>
+<li><b>Fixed-price quote within 5 working days of the survey</b> (example). Your AI pricing already makes this realistic.</li>
+<li><b>A start date you keep</b>, written into the contract.</li>
+<li><b>Materials ordered before day one</b>, so the job never waits.</li>
+<li><b>Two trades in the house at once where it is safe</b>, with your bench of subcontractors booked in advance.</li>
+<li><b>A paid priority start</b> for people in a hurry, with the fee refunded if you miss the date (the same idea Hormozi gave a roofer; see section 7).</li>
+<li><b>Decisions made early</b>: a written list of every choice the homeowner has to make, with dates, so nothing stops the job.</li>
+</ul></div>
+
+<div class="card good"><span class="lab"><span class="num">2</span>Peace of mind, for a premium</span>
+<p>For a homeowner the biggest worry is not the price, it is the risk: a builder who disappears, a price that grows, a job that drags on. Hormozi calls risk &ldquo;the single greatest objection&rdquo;. Take it away in writing and people will pay more for it. Ideas to choose from:</p>
+<ul>
+<li><b>Written price cap:</b> the price only changes if they change the job. (This is the exact lever Hormozi used for a moving company&rsquo;s top package.)</li>
+<li><b>Written programme with a finish date</b>, and a set amount off for each day you run late for reasons you control (conditional on their decisions being made on time).</li>
+<li><b>Weekly photo update</b> every Friday, from the daily log you already keep.</li>
+<li><b>One point of contact</b> (Korea) who answers within the working day.</li>
+<li><b>Tidy-site promise</b> and a clean at handover.</li>
+<li><b>Snag visit within 48 hours</b> of being asked, and the aftercare visits above.</li>
+<li><b>Proof</b>: your Guild of Master Craftsmen membership (make sure it shows in the Guild&rsquo;s public search; we could not find it there), photos of your own finish, Google reviews from past customers, and an insurance-backed warranty scheme for the work.</li>
+</ul>
+<p>Hormozi&rsquo;s types of promise, applied to you: a <b>conditional</b> promise (finish on time if the homeowner makes decisions on time) fits building best. Only promise what you control, and check every written promise with your insurer before you use it. A promise makes a good service sell; it cannot rescue a bad one.</p></div>
+
+<div class="card good"><span class="lab"><span class="num">3</span>Make it easy</span>
+<p>Hormozi: easy should &ldquo;vanish&rdquo;, the customer should not notice the hard parts because you removed them. Done-for-you is worth more than do-it-yourself.</p>
+<ul>
+<li>You handle drawings, structural engineer, building control and party wall notices.</li>
+<li>You coordinate every trade, skips, deliveries and the final clean.</li>
+<li>One price, one contract, one contact, one weekly update.</li>
+<li>A simple online form and calendar to book the Plan and Price visit.</li>
+</ul></div>
+
+<div class="card warn"><span class="lab"><span class="num">4</span>Price: not your lever</span>
+<p>Being cheapest only works when the whole business is built around low cost. Yours is built around finish. When a homeowner pushes on price, add something (a bonus, an upgrade, faster start) rather than cutting the price. Hormozi: &ldquo;never discount the main offer.&rdquo;</p></div>
+
+<div class="card note"><span class="lab">Which one to lead with</span>
+<p>Hormozi says to lead your message with one. For you we would lead with <b>peace of mind</b> (&ldquo;fixed price, written finish date, weekly updates, finished properly&rdquo;), backed by speed and ease. It suits a finish-first carpenter, and it is the thing homeowners in East Kent are most afraid of not getting.</p></div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+<div class="h">4. Your packages (draft names: change them)</div>
+<p>Named packages stop a homeowner comparing you line by line with a cheaper builder: there is nothing identical to compare with. Hormozi calls this becoming a &ldquo;category of one&rdquo;.</p>
+<div class="tw"><table>
+<tr><th>&nbsp;</th><th>Build Only</th><th>The Finished Room (main offer)</th><th>The Premium Finish</th></tr>
+<tr><td>Who it is for</td><td>Homeowners who want to choose and buy their own kitchen and finishes</td><td>Most customers: an extension or kitchen refurb, done start to finish</td><td>Homeowners who want everything handled and the best finish</td></tr>
+<tr><td>Structure, steels, carpentry, making good</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+<tr><td>Kitchen or room fitted, plastered, ready to decorate</td><td>&nbsp;</td><td>&#10003;</td><td>&#10003;</td></tr>
+<tr><td>All trades coordinated, building control, party wall</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+<tr><td>Fixed price, written programme, weekly photo updates</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+<tr><td>Bespoke joinery piece included</td><td>&nbsp;</td><td>One piece</td><td>Full built-ins</td></tr>
+<tr><td>Written price cap and finish-date promise</td><td>&nbsp;</td><td>&nbsp;</td><td>&#10003;</td></tr>
+<tr><td>Decorating and final clean</td><td>&nbsp;</td><td>Clean only</td><td>&#10003;</td></tr>
+<tr><td>Aftercare visits (3 and 12 months)</td><td>&nbsp;</td><td>&#10003;</td><td>&#10003;</td></tr>
+</table></div>
+<p class="src">Show the Premium Finish first (anchor), recommend the Finished Room, and keep Build Only as the downsell. You set the prices; we have deliberately not suggested any.</p>
+</div></section>
+
+<section id="plan"><div class="wrap">
+<div class="h">5. The first 90 days</div>
+<div class="tw"><table>
+<tr><th>When</th><th>What</th><th>Who</th></tr>
+<tr><td><b>Weeks 1 to 2</b><br>Set up</td><td>Company set-up, bank, insurance for main-contractor work, homeowner contract and terms, VAT and CIS (all checked with your accountant and insurer). Decide the packages and the attraction offer.</td><td>Korea leads, Ieuan decides</td></tr>
+<tr><td><b>Weeks 2 to 4</b><br>Price book and bench</td><td>Extend your AI pricing from a carpentry package to a whole job: trade rates, materials markup, preliminaries, contingency, margin check. List your plumber, electrician, plasterer, bricklayer and groundworker with rates and availability.</td><td>Ieuan, with us</td></tr>
+<tr><td><b>Weeks 3 to 5</b><br>Shop window</td><td>Google Business Profile, reviews from past private customers, a page for each package with your own photos, a booking form for the Plan and Price visit, tracking on the website. Fix the loose ends from our audit.</td><td>Korea and us</td></tr>
+<tr><td><b>Weeks 5 to 8</b><br>Switch on</td><td>Small, steady adverts: Google Search for people already looking (extension builders and kitchen refurbishment around Canterbury, Whitstable and Deal), and Facebook and Instagram with before and after photos.</td><td>Us, with weekly numbers to you</td></tr>
+<tr><td><b>Weeks 8 to 12</b><br>First jobs</td><td>Run Plan and Price visits, send fixed quotes fast, win the first job, run the cash test on it, adjust payment stages if needed.</td><td>Ieuan sells, Korea runs the paperwork</td></tr>
+<tr><td><b>Alongside</b></td><td>Hire one finish carpenter for IJB (our hiring plan), so the carpentry keeps running while you run construction jobs.</td><td>Us and Ieuan</td></tr>
+</table></div>
+
+<div class="card"><span class="lab">Numbers to watch every week (Korea&rsquo;s dashboard)</span>
+<ul><li>Enquiries, and where each came from</li><li>Plan and Price visits booked and paid</li><li>Quotes sent, and days from visit to quote</li><li>Jobs won, and the win rate</li><li>Cost of adverts per enquiry and per job won</li><li>Cash in versus cash out on each live job</li><li>Margin on each finished job against the quote</li></ul></div>
+</div></section>
+
+<section id="travel"><div class="wrap">
+<div class="h">6. A model that travels</div>
+<div class="tw"><table>
+<tr><th>Stays the same anywhere</th><th>Changes with the place</th></tr>
+<tr><td>The four stages of offers, the packages, the cash test, the weekly numbers, the hiring process, the AI pricing method</td><td>Rates and materials prices, regulations and permits, contracts, insurance, which adverts and search terms work, local trades</td></tr>
+</table></div>
+<p>The aim is that if you move to Texas in 18 months or in five years, you take a written playbook, swap the numbers, and start again without guessing. And if you keep the UK company running, the same playbook lets someone else run it day to day.</p>
+</div></section>
+
+<section><div class="wrap">
+<div class="h">For Friday: what we would like to decide with you both</div>
+<div class="q"><b>1. Which attraction offer to start with?</b>Our suggestion: the paid Plan and Price visit, credited against the build.</div>
+<div class="q"><b>2. Which lever do you lead with?</b>Our suggestion: peace of mind, backed by speed.</div>
+<div class="q"><b>3. The three packages: names, what is in each, and your prices.</b></div>
+<div class="q"><b>4. Korea&rsquo;s role and hours, while she is job hunting.</b></div>
+<div class="q"><b>5. When to form the construction company:</b> now, or once the first job is priced?</div>
+<div class="q"><b>6. What you would invest to get it started.</b> You said you wanted to hear our view first; we will bring options.</div>
+</div></section>
+
+<section id="examples"><div class="wrap">
+<div class="h">7. Real examples: what Hormozi told other trade businesses</div>
+<div class="card note"><p>These come from Hormozi&rsquo;s podcast and YouTube episodes where he works on a real business live. The figures are as reported in summaries of those episodes; where summaries disagree we say so. We have not named the owners.</p></div>
+
+<div class="card"><span class="lab">A roofing company in St Louis (about $20k to $40k a month)</span>
+<p><b>The problem:</b> chasing big roof replacements, about $7k gross profit each, slow and lumpy.</p>
+<p><b>What he told them:</b></p>
+<ul>
+<li><b>Lead with the small job competitors skip.</b> Repairs at a few thousand dollars, high margin, quick to sell. The repair &ldquo;earns the right&rdquo; to quote the replacement later.</li>
+<li><b>Sell the rest of what the house needs while the crew is there</b>, using the four-step menu: talk them out of what they don&rsquo;t need, recommend what they do, give a choice of A or B, take payment on the card already on file.</li>
+<li><b>Charge for speed:</b> a 20% priority fee to have the job done by the end of the week, refunded if they miss it.</li>
+<li><b>A small yearly maintenance plan</b> that gives credit towards repairs and an annual inspection. Its real job is a booked visit where the next piece of work gets sold.</li>
+</ul>
+<p><b>Reported result:</b> monthly revenue up roughly six-fold in 90 days (summaries differ on the starting figure), and five-star reviews from under 20 to 62. The maintenance plan was still slow to take off at that point.</p>
+<p><b>For you:</b> your small carpentry jobs (staircases, doors, built-ins, flooring) can be the &ldquo;repair&rdquo; that earns the right to quote the kitchen or the extension. And a paid priority start date is the same idea as his priority fee.</p></div>
+
+<div class="card"><span class="lab">A duct and dryer-vent cleaning company in South Carolina ($1.25M a year)</span>
+<p><b>The problem:</b> profitable, but revenue had stopped growing.</p>
+<p><b>What he told them:</b></p>
+<ul>
+<li><b>Raise prices</b> (summaries say 10% to 23%) and back the price with a two-year workmanship promise. His maths: a 10% price rise was worth about 25% more profit, as long as most quotes still closed.</li>
+<li><b>Go back to past customers</b> with a free yearly check and seasonal emails. He expected 20% to 30% of the year&rsquo;s revenue to come from people who had already bought.</li>
+<li><b>Partners who send work get value, not cash:</b> partners could resell a cheap entry service and keep the money, and the company sold the main service afterwards.</li>
+<li><b>Community events:</b> one homeowners&rsquo; association event booked 55+ inspections.</li>
+</ul>
+<p><b>Reported result:</b> a year later it was tracking towards $2.3M to $2.5M, with leads up from about 120 to about 200 a month.</p>
+<p><b>For you:</b> your past private customers are the cheapest jobs you will ever win. Korea can run the &ldquo;free 12-month check&rdquo; and a seasonal email from day one.</p></div>
+
+<div class="card"><span class="lab">A $300k moving company</span>
+<ul>
+<li>Stop charging by the hour; charge a <b>flat price for the job</b>.</li>
+<li>Open every call with the <b>VIP package</b> (certified movers, all materials, insurance, a written price cap with no hidden fees). Show the standard package only to people who say price is the issue.</li>
+<li>Match a competitor&rsquo;s price only if they match every part of the package.</li>
+<li>Instead of paying estate agents a cash referral fee, <b>give their clients a free upgrade</b>. In one month, estate agents sent 6 jobs worth about $15k, close to what Google produced.</li>
+<li>Pay crews a bonus for five-star reviews.</li>
+</ul>
+<p><b>For you:</b> estate agents, architects, kitchen showrooms and structural engineers around Canterbury all meet homeowners before a builder does. Offer their clients a free piece of bespoke joinery rather than a cash fee.</p></div>
+
+<div class="card"><span class="lab">A residential waste collection firm losing money</span>
+<p>He found that the first month did not cover the cost of winning the customer. Fixes discussed: set-up fees, small price rises, and rewards for paying longer up front.</p>
+<p><b>For you:</b> this is the cash test from section 1. Check it on every job before you scale the adverts.</p></div>
+
+<div class="card good"><span class="lab">What these add to your money model</span>
+<ul>
+<li><b>Small jobs feed big jobs:</b> use a carpentry job as the way in.</li>
+<li><b>A paid priority start</b>, with the fee refunded if you miss the date.</li>
+<li><b>Go back to past customers</b> every year with a free check.</li>
+<li><b>Referral partners get a free upgrade for their clients</b>, not cash.</li>
+<li><b>Price up, backed by a written promise</b>, and watch that most quotes still close.</li>
+<li><b>Lead with the top package</b>, and show the standard one only when price comes up.</li>
+</ul></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="h">Where these ideas come from</div>
+<div class="card"><p class="src">Alex Hormozi, <i>$100M Money Models</i> (2025) and his video on all the money model strategies; Alex Hormozi, <i>$100M Offers</i> (the value equation and the commodity problem); his podcast episode on the four ways to beat other businesses (speed, risk, ease and price); and his live business episodes: &ldquo;How I Would Build a $10M Service Business&rdquo; (the roofer), &ldquo;Building a $2,500,000 Business for a Stranger&rdquo; (the cleaning firm), &ldquo;Scaling a $300K Moving Company in 60 Minutes&rdquo; and &ldquo;Building a $1,000,000 Business for a Stranger&rdquo; (the waste firm). We read summaries and part-transcripts of these rather than the full books, and the translation to a building company is ours.</p></div>
+</div></section>
+
+<footer><div class="wrap">Prepared by Andrei Givero &middot; AG1 Consulting &middot; for Ieuan and Korea, IJB Carpentry Specialists. Call: Friday 11 December 2026, 5:30pm UK time.<b>&#9888; This is a discussion document, not a proposal, and nothing in it is priced by us. Figures marked &ldquo;you said&rdquo; are from our call on 8 December and were not checked; figures marked &ldquo;example&rdquo; are illustrations to replace with your own.</b><b>&#9888; This is not legal, tax, insurance or financial advice. Company set-up, contracts, VAT, CIS, insurance, prize draws, written promises and customer finance should all be checked with your accountant, insurer or a solicitor.</b><b>&#9888; Nothing in this page promises a number of enquiries, jobs, a timescale or a result.</b></div></footer>
+</body></html>
