@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<title>Audit part 2 &middot; IJB Carpentry &middot; AG1 Consulting</title>
+<style>
+:root{--bg:#f3f6f8;--line:#dbe3e9;--ink:#13202a;--acc:#1f3b5c;--accd:#152a42;--red:#c62d2d}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.hh{background:linear-gradient(140deg,#0b131c,#14202e 55%,#1f3b5c);padding:30px 0 26px}
+header.hh *{color:#fff}
+.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#ecd3a8!important;font-weight:700}
+h1{font-size:30px;line-height:1.22;margin:8px 0 10px;letter-spacing:-.4px}
+.sub{color:#e1e6ec!important;font-size:14.5px}
+nav.hb{background:#0b131c;position:sticky;top:0;z-index:9;overflow-x:auto}
+nav.hb .wrap{display:flex;gap:2px;padding:0 16px}
+nav.hb a{color:#b9c7d0;text-decoration:none;font-size:13.5px;font-weight:600;padding:12px 11px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.hb a:hover{color:#fff}nav.hb a.on{color:#fff;border-bottom-color:#d4a464}
+section{padding:24px 0}
+.h{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#56636d;font-weight:800;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:19px 21px;margin-bottom:11px}
+.card.bad{border-left:5px solid #b02a20}.card.warn{border-left:5px solid #c7971a}.card.good{border-left:5px solid #157a52}
+.card.note{background:#f3f5f8;border-left:5px solid var(--acc)}.card.priv{background:#fff7e6;border-left:5px solid #b45309}
+.lab{font-weight:800;font-size:16px;display:block;margin-bottom:7px}
+p{margin:0 0 9px}p:last-child{margin-bottom:0}b{color:#000}a{color:var(--accd)}
+ul,ol{margin:0 0 4px;padding-left:20px}li{margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tiles>*{min-width:0}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:11px;text-decoration:none;color:inherit}
+.tile:hover{border-color:var(--acc);box-shadow:0 2px 14px rgba(31,59,92,.18)}
+.tile .t{font-weight:800;font-size:17px;color:#0b131c;margin-bottom:5px}.tile .d{color:#3b4852;font-size:14.5px}
+.tile .m{color:var(--accd);font-size:13px;font-weight:700;margin-top:8px}
+.tile.big{background:linear-gradient(140deg,#0b131c,#14202e);border:0}.tile.big .t{color:#fff}.tile.big .d{color:#d6dde6}.tile.big .m{color:#ecd3a8}
+@media(max-width:700px){.tiles{grid-template-columns:1fr}}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:11px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+.kpi b{display:block;font-size:26px;line-height:1.1;color:#0b131c}.kpi span{font-size:13px;color:#56636d}
+@media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:11px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:#0b131c;color:#fff;text-align:left;padding:9px 10px;font-size:12.5px;white-space:nowrap}
+td{border-top:1px solid var(--line);padding:9px 10px;vertical-align:top}
+tr.me td{background:#eef2f6!important;font-weight:600}
+.gb{display:inline-block;min-width:38px;text-align:center;color:#fff!important;font-weight:800;border-radius:6px;padding:3px 6px}
+.bar{height:7px;background:#e6ebef!important;border-radius:4px;margin-top:6px}.bar i{display:block;height:7px;border-radius:4px}
+.sc-hero{display:flex;gap:22px;align-items:center;background:#fff!important;border:1px solid var(--line);border-radius:11px;padding:20px 22px;margin-bottom:12px;flex-wrap:wrap}
+.sc-g{font-size:64px;font-weight:900;line-height:1}
+.sc-s{font-size:15px;color:#56636d!important}.sc-s b{font-size:22px;color:#000!important}
+.sc-v{flex:1;min-width:240px;font-size:15px;color:#13202a!important}
+.proj{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:#fff!important;border:1px dashed #1f3b5c;border-radius:11px;padding:16px 20px;margin-bottom:12px}
+.proj .arrow{font-size:28px;color:#1f3b5c!important}
+.q{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 18px;margin-bottom:9px}.q b{display:block}
+.src{font-size:12.5px;color:#56636d}
+.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:#1f3b5c;color:#fff!important;font-weight:900;align-items:center;justify-content:center;margin-right:8px}
+.shot{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.shot img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+@media(max-width:700px){.shot{grid-template-columns:1fr 1fr}}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:18px 0 34px}
+footer,footer b{color:#66727b;font-size:11.5px;line-height:1.62}footer b{display:block;margin-top:7px}
+@media(max-width:620px){h1{font-size:24px}.sc-g{font-size:48px}th{white-space:normal}table{font-size:13px}td,th{padding:7px 8px}.card{padding:16px 15px}}
+.sc-hero{flex-wrap:wrap}.proj{flex-wrap:wrap}@media(max-width:700px){.tw{overflow-x:auto}}</style></head>
+<body>
+<header class="hh"><div class="wrap"><div class="eyebrow">Updated 8 December 2026 &middot; next call Friday 11 December, 5:30pm UK time</div><h1>Your website, as a homeowner planning a &pound;30k to &pound;100k extension sees it.</h1>
+<div class="sub">IJB Carpentry Specialists &middot; audit part 2 &middot; AG1 Consulting</div></div></header>
+<nav class="hb"><div class="wrap"><a href="assets.html">Start here</a><a href="index.html">The audit</a><a href="index.html#scorecard">Scorecard</a><a href="competitors.html">Competitors and hiring</a><a href="plan.html">The hiring plan</a><a href="money-model.html">The money model</a><a href="audit2.html" class="on">Audit part 2</a><a href="builders.html">Local builders</a><a href="agenda.html">The call</a><a href="https://andrei170.github.io/ijb-carpentry-demo/">Demo careers page</a></div></nav>
+
+<section><div class="wrap">
+<div class="h">Why a second audit</div>
+<div class="card note"><p>Our first audit (20 November) graded your website as a place a good carpenter would want to <b>work</b>. On Tuesday you told us the bigger plan is a construction company doing extensions, kitchen knock-throughs and full renovations. So on 8 December we read every page again, plus your Guild, Facebook and Instagram pages, and graded it the way a homeowner choosing a builder would.</p></div>
+
+<div class="sc-hero"><div class="sc-g" style="color:#b45309!important">D</div><div class="sc-s"><b>44 / 100</b><br>15 checks, weighted towards the ones that decide whether a homeowner rings you about a big job</div><div class="sc-v">The site sells a skilled carpenter who fits kitchens, floors and media walls. It does not yet sell a builder you would trust with a &pound;30k to &pound;100k extension. The craft and the testimonials are real; what is missing is the offer, the proof of big jobs, and anything recent.</div></div>
+
+<div class="card good"><span class="lab">&#11088; What already works</span><ul>
+<li><b>Real work and a real person:</b> three genuine project write-ups (a Whitfield refurbishment, a new build, a kitchen in Deal) and an About page that reads like you.</li>
+<li><b>Guild of Master Craftsmen:</b> your listing is live under &ldquo;I Jones Building&rdquo; (Canterbury), accepted November 2022, with insurance details and customer references provided and assessed by a regional assessor. (Our first audit said we could not find it; we searched under the wrong name. Correction made.)</li>
+<li><b>Tap-to-call on every page</b>, and active Facebook (177 followers) and Instagram (521 followers, 198 posts).</li>
+<li>A blog post that says it straight: &ldquo;I will not be the cheapest.&rdquo;</li>
+</ul></div>
+</div></section>
+
+<section id="scorecard"><div class="wrap">
+<div class="h">The graded scorecard</div>
+<div class="tw"><table>
+<tr><th>Grade</th><th>Check</th><th>What we found (8 December 2026)</th><th>The fix</th></tr>
+<tr><td><span class="gb" style="background:#b45309!important">D</span></td><td>Headline and offer for extensions and renovations</td><td>The home page opens with your name, &ldquo;Carpentry Specialists&rdquo; and the phone number. The page title is &ldquo;Carpenter | Ijb Carpentry Specialist&rdquo;. Nothing above the fold mentions extensions.</td><td>&ldquo;House extensions, kitchen refurbs and full renovations in Canterbury and East Kent&rdquo;, with a &ldquo;Book a site visit&rdquo; button.</td></tr>
+<tr><td><span class="gb" style="background:#b45309!important">D</span></td><td>Services listed</td><td>&ldquo;Extensions and renovations&rdquo; appears once, as one bullet in a list of nine. The services page covers garden rooms, kitchens, bespoke work and flooring. Steels, structural work, building control and knock-throughs are never mentioned.</td><td>One page each for extensions, kitchen refurbs (including knock-throughs and steels) and full renovations, saying you manage the trades, the engineer and building control.</td></tr>
+<tr><td><span class="gb" style="background:#c7971a!important">C-</span></td><td>Proof of finished jobs</td><td>Three real write-ups, but the projects page still shows template headings (&ldquo;The Nelson&rsquo;s Project&rdquo;, &ldquo;20131 Grove Street&rdquo;, &ldquo;The Jefferson&rsquo;s Lake House&rdquo;). No extension case study. The St Margaret&rsquo;s renovation post ends &ldquo;I will keep you updated&rdquo; and was never finished.</td><td>Delete the template entries. Add three extension or knock-through case studies with before, during and after photos, town, time on site and a budget band.</td></tr>
+<tr><td><span class="gb" style="background:#b45309!important">D</span></td><td>Reviews</td><td>Four testimonials on the site, none dated, none for an extension. The Guild listing shows 0 reviews. No Google reviews found. (Search results suggest 14 Checkatrade reviews, the latest from 2024; Checkatrade blocked us reading it directly.)</td><td>Ask past private customers for Google reviews; link the Guild and Checkatrade profiles from the site.</td></tr>
+<tr><td><span class="gb" style="background:#c7971a!important">C</span></td><td>Trust</td><td>Good Guild wording and badge, but the badge does not link to the listing. Nothing about insurance, guarantees or how deposits are handled.</td><td>Link the badge. Add a trust line: insured, workmanship guarantee in years, Guild-assessed, how payments work.</td></tr>
+<tr><td><span class="gb" style="background:#b45309!important">D</span></td><td>Price signals</td><td>&ldquo;All at an affordable price!&rdquo; and &ldquo;we price fairly&rdquo;. No ranges or typical project sizes.</td><td>&ldquo;Typical projects&rdquo; bands for extensions and kitchen refurbs. A local rival already has a cost calculator (see <a href="builders.html">the builders page</a>).</td></tr>
+<tr><td><span class="gb" style="background:#c7971a!important">C-</span></td><td>Process explained</td><td>An &ldquo;Our Expertise&rdquo; list in contractor terms (&ldquo;Completion of pinch list&rdquo;, &ldquo;Contract closeout procurement&rdquo;). No homeowner steps.</td><td>Five steps: visit, fixed quote, plans and building control, build, handover.</td></tr>
+<tr><td><span class="gb" style="background:#c7971a!important">C</span></td><td>How to get a quote</td><td>Tap-to-call works. The form asks only for name, email, phone and address: no box to describe the project, no budget, no photos, no booking link.</td><td>Add project description, budget band, timescale and photo upload, and a link to book the visit.</td></tr>
+<tr><td><span class="gb" style="background:#b02a20!important">F</span></td><td>Speed of reply</td><td>Only &ldquo;we will be in touch&rdquo;.</td><td>A promise: &ldquo;we call you back the same working day.&rdquo;</td></tr>
+<tr><td><span class="gb" style="background:#c7971a!important">C</span></td><td>Mobile</td><td>A separate mobile layout and the call link are there. We did not test it on a phone.</td><td>Check on a phone; add a fixed call and quote bar.</td></tr>
+<tr><td><span class="gb" style="background:#c7971a!important">C</span></td><td>Page weight</td><td>Each page is 0.5 to 1.1 MB of code, with 23 images on the home page. We did not run a speed test.</td><td>Compress the gallery images.</td></tr>
+<tr><td><span class="gb" style="background:#b45309!important">D</span></td><td>Local search</td><td>Visible copy says only &ldquo;Kent, England&rdquo;. Town names appear only in blog posts. No Google Business Profile found.</td><td>Put Canterbury, Whitstable, Herne Bay, Faversham and Deal in page titles and service pages; create a Google Business Profile.</td></tr>
+<tr><td><span class="gb" style="background:#b02a20!important">F</span></td><td>Tracking</td><td>No Google Analytics, Tag Manager, Meta pixel or Google Ads tag on any page we checked.</td><td>Install them before any advert runs, and track form sends and call taps.</td></tr>
+<tr><td><span class="gb" style="background:#b02a20!important">F</span></td><td>Up to date</td><td>Footer says &ldquo;&copy; 2022&rdquo;. Pages last changed September 2023. Latest blog post July 2023.</td><td>Update the footer, add current jobs, one project a month.</td></tr>
+<tr><td><span class="gb" style="background:#c7971a!important">C</span></td><td>Contact details</td><td>The About page links to info@ijbcarpentry.co.uk; that domain does not exist, so those emails bounce. Everywhere else uses info@ijb-carpentry.com, which works. The trading name differs: IJB on the site, &ldquo;I Jones Building&rdquo; on the Guild.</td><td>Fix the About email link; choose one name for the new company and use it everywhere.</td></tr>
+</table></div>
+<p class="src">Grades are ours. Overall 44 weights offer, proof, reply speed and freshness more heavily; a plain average of the 15 grades is about 51.</p>
+</div></section>
+
+<section><div class="wrap">
+<div class="h">The eight fixes that matter most for winning building work</div>
+<ol>
+<li><b>Rewrite the top of the home page</b> around extensions, kitchen refurbs and renovations, with a &ldquo;Book a site visit&rdquo; button.</li>
+<li><b>Show the big jobs</b>: delete the template entries; add three extension or knock-through case studies (the St Margaret&rsquo;s and Waterloo builds are the obvious first two).</li>
+<li><b>Get Google reviews and a Google Business Profile</b>, and link your Guild and Checkatrade listings.</li>
+<li><b>Fix the quote form</b> and promise a same-day callback.</li>
+<li><b>Add the three service pages</b>, naming steels, the engineer and building control.</li>
+<li><b>Add a trust line</b>: insurance, guarantee, Guild-assessed, how payments work.</li>
+<li><b>Give price guidance and a five-step process</b>, and drop the contractor jargon.</li>
+<li><b>Housekeeping and tracking</b>: the broken email link, the 2022 footer, town names in titles, Google Analytics and the Meta pixel before any advert.</li>
+</ol>
+<div class="card note"><p>Most of these are a day or two of work, and they are the &ldquo;shop window&rdquo; step (weeks 3 to 5) in <a href="money-model.html#plan">the first 90 days</a>. If the construction company trades under a new name, they become the brief for its new site instead.</p></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="h">What we could not check</div>
+<ul><li>Google Business Profile: none found in search, but please check Google Maps yourself.</li><li>Checkatrade: blocked our reader, so its figures come from search results.</li><li>Facebook posts and reviews, which need a login.</li><li>How the site looks and loads on a real phone, and whether the contact form sends (we submit nothing).</li></ul>
+</div></section>
+
+<footer><div class="wrap">Prepared by Andrei Givero &middot; AG1 Consulting &middot; for Ieuan and Korea, IJB Carpentry Specialists. Next call: Friday 11 December 2026, 5:30pm UK time.<b>&#9888; Read from your public website, the Guild of Master Craftsmen&rsquo;s public listing, Facebook and Instagram on 8 December 2026. We contacted nobody and submitted no forms.</b><b>&#9888; This is a discussion document, not a proposal, and nothing in it is priced. Nothing here promises enquiries, jobs, a timescale or a result.</b></div></footer>
+</body></html>
