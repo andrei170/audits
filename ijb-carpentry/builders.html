@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<title>Local builders &middot; IJB Carpentry &middot; AG1 Consulting</title>
+<style>
+:root{--bg:#f3f6f8;--line:#dbe3e9;--ink:#13202a;--acc:#1f3b5c;--accd:#152a42;--red:#c62d2d}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.hh{background:linear-gradient(140deg,#0b131c,#14202e 55%,#1f3b5c);padding:30px 0 26px}
+header.hh *{color:#fff}
+.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#ecd3a8!important;font-weight:700}
+h1{font-size:30px;line-height:1.22;margin:8px 0 10px;letter-spacing:-.4px}
+.sub{color:#e1e6ec!important;font-size:14.5px}
+nav.hb{background:#0b131c;position:sticky;top:0;z-index:9;overflow-x:auto}
+nav.hb .wrap{display:flex;gap:2px;padding:0 16px}
+nav.hb a{color:#b9c7d0;text-decoration:none;font-size:13.5px;font-weight:600;padding:12px 11px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.hb a:hover{color:#fff}nav.hb a.on{color:#fff;border-bottom-color:#d4a464}
+section{padding:24px 0}
+.h{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#56636d;font-weight:800;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:19px 21px;margin-bottom:11px}
+.card.bad{border-left:5px solid #b02a20}.card.warn{border-left:5px solid #c7971a}.card.good{border-left:5px solid #157a52}
+.card.note{background:#f3f5f8;border-left:5px solid var(--acc)}.card.priv{background:#fff7e6;border-left:5px solid #b45309}
+.lab{font-weight:800;font-size:16px;display:block;margin-bottom:7px}
+p{margin:0 0 9px}p:last-child{margin-bottom:0}b{color:#000}a{color:var(--accd)}
+ul,ol{margin:0 0 4px;padding-left:20px}li{margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tiles>*{min-width:0}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:11px;text-decoration:none;color:inherit}
+.tile:hover{border-color:var(--acc);box-shadow:0 2px 14px rgba(31,59,92,.18)}
+.tile .t{font-weight:800;font-size:17px;color:#0b131c;margin-bottom:5px}.tile .d{color:#3b4852;font-size:14.5px}
+.tile .m{color:var(--accd);font-size:13px;font-weight:700;margin-top:8px}
+.tile.big{background:linear-gradient(140deg,#0b131c,#14202e);border:0}.tile.big .t{color:#fff}.tile.big .d{color:#d6dde6}.tile.big .m{color:#ecd3a8}
+@media(max-width:700px){.tiles{grid-template-columns:1fr}}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:11px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+.kpi b{display:block;font-size:26px;line-height:1.1;color:#0b131c}.kpi span{font-size:13px;color:#56636d}
+@media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:11px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:#0b131c;color:#fff;text-align:left;padding:9px 10px;font-size:12.5px;white-space:nowrap}
+td{border-top:1px solid var(--line);padding:9px 10px;vertical-align:top}
+tr.me td{background:#eef2f6!important;font-weight:600}
+.gb{display:inline-block;min-width:38px;text-align:center;color:#fff!important;font-weight:800;border-radius:6px;padding:3px 6px}
+.bar{height:7px;background:#e6ebef!important;border-radius:4px;margin-top:6px}.bar i{display:block;height:7px;border-radius:4px}
+.sc-hero{display:flex;gap:22px;align-items:center;background:#fff!important;border:1px solid var(--line);border-radius:11px;padding:20px 22px;margin-bottom:12px;flex-wrap:wrap}
+.sc-g{font-size:64px;font-weight:900;line-height:1}
+.sc-s{font-size:15px;color:#56636d!important}.sc-s b{font-size:22px;color:#000!important}
+.sc-v{flex:1;min-width:240px;font-size:15px;color:#13202a!important}
+.proj{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:#fff!important;border:1px dashed #1f3b5c;border-radius:11px;padding:16px 20px;margin-bottom:12px}
+.proj .arrow{font-size:28px;color:#1f3b5c!important}
+.q{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 18px;margin-bottom:9px}.q b{display:block}
+.src{font-size:12.5px;color:#56636d}
+.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:#1f3b5c;color:#fff!important;font-weight:900;align-items:center;justify-content:center;margin-right:8px}
+.shot{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.shot img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+@media(max-width:700px){.shot{grid-template-columns:1fr 1fr}}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:18px 0 34px}
+footer,footer b{color:#66727b;font-size:11.5px;line-height:1.62}footer b{display:block;margin-top:7px}
+@media(max-width:620px){h1{font-size:24px}.sc-g{font-size:48px}th{white-space:normal}table{font-size:13px}td,th{padding:7px 8px}.card{padding:16px 15px}}
+.sc-hero{flex-wrap:wrap}.proj{flex-wrap:wrap}@media(max-width:700px){.tw{overflow-x:auto}}</style></head>
+<body>
+<header class="hh"><div class="wrap"><div class="eyebrow">Updated 8 December 2026 &middot; next call Friday 11 December, 5:30pm UK time</div><h1>The builders you would compete with: 13 East Kent firms, and the gap none of them fill.</h1>
+<div class="sub">For Ieuan and Korea &middot; extensions, kitchen knock-throughs and renovations across East Kent &middot; AG1 Consulting</div></div></header>
+<nav class="hb"><div class="wrap"><a href="assets.html">Start here</a><a href="index.html">The audit</a><a href="index.html#scorecard">Scorecard</a><a href="competitors.html">Competitors and hiring</a><a href="plan.html">The hiring plan</a><a href="money-model.html">The money model</a><a href="audit2.html">Audit part 2</a><a href="builders.html" class="on">Local builders</a><a href="agenda.html">The call</a><a href="https://andrei170.github.io/ijb-carpentry-demo/">Demo careers page</a></div></nav>
+
+<section><div class="wrap">
+<div class="h">What we did</div>
+<div class="card note"><p>On 8 December we read the websites of 13 building firms that take on extensions, kitchen refurbishments and renovations in and around Canterbury, Whitstable, Faversham and Deal, plus what their review and trade-body listings show publicly. These are the firms a homeowner will find alongside the new construction company. We left out lead-generation websites posing as local builders, firms based outside East Kent, and one firm whose website no longer works.</p>
+<p>Everything below is what each firm shows publicly. &ldquo;Not stated&rdquo; means we could not find it on their site, not that they do not do it. Ratings are what was visible on 8 December, and we say where from.</p></div>
+
+<div class="card good"><span class="lab">The short version</span>
+<ul>
+<li><b>They all say the same three things:</b> years of experience, quality workmanship, fully insured.</li>
+<li><b>Not one of the 13 publishes a fixed price or price cap, a finish date, a promise of regular progress updates, or finance.</b></li>
+<li><b>Reviews are thin.</b> The most Google reviews we could see on any of them was 34. One firm&rsquo;s Checkatrade rating has lapsed; another&rsquo;s Trustpilot reviews are from 2018.</li>
+<li>So the &ldquo;peace of mind&rdquo; offer in <a href="money-model.html">the money model</a> (written fixed price, finish date, weekly photos, one contact) is not something the market already offers. It is the gap.</li>
+</ul></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="h">Side by side</div>
+<div class="tw"><table>
+<tr><th>Firm</th><th>Base</th><th>Reviews seen (source)</th><th>Trade bodies shown</th><th>Price shown?</th><th>Guarantee shown?</th><th>One contact?</th><th>Stands out for</th></tr>
+<tr class="me"><td><b>IJB (the new construction company)</b></td><td>Canterbury</td><td>No Google listing found yet</td><td>Guild of Master Craftsmen (per your site)</td><td>To decide</td><td>To decide</td><td>Korea</td><td>Finish carpentry; bespoke joinery</td></tr>
+<tr><td>Lloyd Lundie Building Contractors</td><td>Challock (covers Canterbury, Whitstable)</td><td>5.0 from 15 Google reviews (own site)</td><td>Guild of Master Craftsmen since 2007</td><td><b>Yes: an online extension cost calculator</b> (&pound;2,600 to &pound;3,100 per m&sup2; single-storey rear, before VAT, indicative)</td><td><b>10-year workmanship guarantee</b></td><td>Not stated</td><td>Most open on price; a guide to removing a kitchen wall</td></tr>
+<tr><td>AE Building Services</td><td>Canterbury area</td><td>11 testimonials on site</td><td>TrustMark, FMB, Checkatrade</td><td><b>Publishes sample estimates</b>; itemised quotes</td><td>Not stated</td><td><b>Yes</b> (named site and office contacts)</td><td>Transparency on how quotes look</td></tr>
+<tr><td>True-Build Solutions</td><td>Faversham</td><td>Checkatrade 10/10, member since 2014 (search result)</td><td>FMB (confirmed), TrustMark, Checkatrade, Kent Trading Standards Checked</td><td>Not stated</td><td>Not stated</td><td>Owner named</td><td>High-end extensions; 21 local testimonials</td></tr>
+<tr><td>Smith &amp; Sons of Deal</td><td>Deal</td><td>5.0 from 34 Google reviews (own site)</td><td>FMB, Kent Trading Standards Checked</td><td>Not stated</td><td>Not stated</td><td>Not stated</td><td>About 60 years, family firm; drone roof surveys</td></tr>
+<tr><td>Hawks Developments</td><td>Faversham</td><td>36 Checkatrade reviews, rating lapsed (search result)</td><td>FMB and NHBC logos, Checkatrade</td><td>Not stated</td><td>Not stated</td><td>Not stated</td><td>WhatsApp contact; project lists by town</td></tr>
+<tr><td>A O&rsquo;Connor Building Services</td><td>Folkestone (covers Deal, Canterbury)</td><td>Checkatrade 10/10 from 25 (own site)</td><td>Checkatrade</td><td>A cost guide, but no figures</td><td>Checkatrade&rsquo;s own &pound;1,000 guarantee</td><td><b>Yes</b> (owner runs every job)</td><td>Names steel beams and knock-throughs; WhatsApp</td></tr>
+<tr><td>Risdon Renovations</td><td>Faversham</td><td>Not shown</td><td>Heritage contractor logos</td><td>No: says prices move too often to publish</td><td>Set per quote</td><td><b>Yes</b></td><td>Design-and-build, 40+ years, oak frame</td></tr>
+<tr><td>Browne &amp; Sons</td><td>Whitstable</td><td>Trustpilot 3.8 from 2 reviews (2018)</td><td>Checkatrade, Kent Trading Standards Checked</td><td>Not stated</td><td>Not stated</td><td><b>Yes</b> (a dedicated project manager)</td><td>Explains its building process; local case studies</td></tr>
+<tr><td>Active Renovations</td><td>Ashford (covers Canterbury)</td><td>Not shown</td><td>None shown</td><td>Itemised quotes, &ldquo;no hidden costs&rdquo;</td><td>Written workmanship guarantee (length not stated)</td><td><b>Yes</b></td><td>Timeline given before start; WhatsApp</td></tr>
+<tr><td>EJK Construction</td><td>Wingham</td><td>Not shown</td><td>None shown</td><td>Not stated</td><td>Not stated</td><td>Acts as project manager</td><td>The only &ldquo;package&rdquo; seen: build plus interior design</td></tr>
+<tr><td>ID Smith Construction</td><td>Faversham</td><td>Not shown</td><td>None shown</td><td>Free site survey</td><td>Not stated</td><td>Not stated</td><td>All trades in-house; kitchens and adaptations</td></tr>
+<tr><td>Young Construction Services</td><td>Faversham</td><td>6 testimonials on site</td><td>None shown</td><td>Not stated</td><td>Not stated</td><td>Not stated</td><td>New builds and extensions; FAQ page</td></tr>
+<tr><td>Woods Builders</td><td>Deal</td><td>2 testimonials on site</td><td>NHBC, SafeContractor</td><td>Free property appraisal</td><td>Not stated</td><td>Not stated</td><td>Before-and-after project pages</td></tr>
+</table></div>
+<p class="src">Sources: each firm&rsquo;s own website, read 8 December 2026; the FMB member register (True-Build); Trustpilot (Browne &amp; Sons); Checkatrade figures from search results and firms&rsquo; own sites, because Checkatrade blocked direct reading. Trade-body memberships are as each firm presents them; we only checked one register.</p>
+</div></section>
+
+<section><div class="wrap">
+<div class="h">What none of the 13 do</div>
+<div class="tw"><table>
+<tr><th>Nobody offers</th><th>What the new company could offer instead</th></tr>
+<tr><td>A written fixed price or price cap</td><td>&ldquo;The price only changes if you change the job&rdquo;, in the contract.</td></tr>
+<tr><td>A finish date, a start date or a quote turnaround</td><td>A fixed-price quote within 5 working days of the survey, a written start date and programme.</td></tr>
+<tr><td>Regular progress updates</td><td>A photo update every Friday, from the daily log Ieuan already keeps.</td></tr>
+<tr><td>Finance or clear packages</td><td>The three packages (Build Only, The Finished Room, The Premium Finish), and finance through a regulated partner.</td></tr>
+<tr><td>A named, insurance-backed warranty</td><td>An insurance-backed warranty on the work, plus aftercare visits at 3 and 12 months.</td></tr>
+<tr><td>Online booking for a survey</td><td>A calendar link to book the Plan and Price visit.</td></tr>
+<tr><td>A paid survey credited against the build</td><td>The Plan and Price visit.</td></tr>
+<tr><td>A kitchen knock-through sold as a product</td><td>&ldquo;Kitchen knock-through: steels, engineer&rsquo;s calculations and building control included&rdquo;, with a clear starting price.</td></tr>
+</table></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="h">Where the bar already is (match these on day one)</div>
+<div class="card warn"><ul>
+<li><b>Price openness:</b> Lloyd Lundie&rsquo;s per-m&sup2; calculator and AE&rsquo;s sample estimates. A homeowner who has seen those will expect at least a price guide.</li>
+<li><b>One point of contact:</b> five of the 13 promise it already.</li>
+<li><b>A long guarantee:</b> Lloyd Lundie shows 10 years on workmanship.</li>
+<li><b>WhatsApp:</b> three firms offer it.</li>
+<li><b>Trade bodies:</b> the best-presented firms show FMB and TrustMark as well as Checkatrade. Your Guild membership counts: it is listed under &ldquo;I Jones Building&rdquo;, so link it from your site.</li>
+</ul></div>
+
+<div class="card good"><span class="lab">What this means</span>
+<p>The market is full of competent, family-run builders, and almost none of them give a homeowner a reason to choose them before the first site visit. The fears that matter on a &pound;30k to &pound;100k job are the price growing, the job dragging on and not knowing what is happening. Nobody here takes those on in writing. That is the opening for the new company, and it matches Hormozi&rsquo;s point that a business only needs to clearly beat everyone on one thing.</p>
+<p>Reviews are the second opening. With the most visible count at 34, a firm that asks every customer for a Google review could out-rank long-established names within a year. Ieuan&rsquo;s past private customers are the place to start.</p>
+<p class="src">Price guide figures from Lloyd Lundie&rsquo;s own calculator also sit inside the South East ranges in <a href="money-model.html#market">section 8 of the money model</a>.</p></div>
+</div></section>
+
+<footer><div class="wrap">Prepared by Andrei Givero &middot; AG1 Consulting &middot; for Ieuan and Korea, IJB Carpentry Specialists. Next call: Friday 11 December 2026, 5:30pm UK time.<b>&#9888; Read from public websites and listings on 8 December 2026. We contacted nobody and submitted no forms. &ldquo;Not stated&rdquo; means not found on the firm&rsquo;s site, not that the firm does not offer it.</b><b>&#9888; This is a discussion document, not a proposal, and nothing in it is priced by us. Nothing here promises enquiries, jobs, a timescale or a result.</b></div></footer>
+</body></html>
