@@ -1,0 +1,107 @@
+<!doctype html><html lang='en-GB'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta name='robots' content='noindex,nofollow,noarchive,nosnippet'><title>Your Adverts, Mocked Up &middot; A-Z Scaffolding</title><style>
+:root{--bg:#f4f5f7;--line:#dfe3e8;--ink:#16191d;--acc:#1f6f8b;--accd:#15536a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px}
+header.hh{background:linear-gradient(145deg,#10161b,#1d2a33 55%,#1f5a70);padding:30px 0 26px}
+header.hh *{color:#fff}
+.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#9fd6ea;font-weight:700}
+h1{font-size:30px;line-height:1.22;margin:8px 0 10px;letter-spacing:-.4px}
+.sub{color:#e3e6ea;font-size:14.5px}
+nav.hb{background:#0e1115;position:sticky;top:0;z-index:9;overflow-x:auto}
+nav.hb .wrap{display:flex;gap:2px;padding:0 16px}
+nav.hb a{color:#c2c8ce;text-decoration:none;font-size:13.5px;font-weight:600;padding:12px 11px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.hb a:hover{color:#fff}
+nav.hb a.on{color:#fff;border-bottom-color:#9fd6ea}
+section{padding:24px 0}
+.h{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#5b636b;font-weight:800;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:19px 21px;margin-bottom:11px}
+.card.bad{border-left:5px solid #b02a20}.card.warn{border-left:5px solid #c7971a}
+.card.good{border-left:5px solid #157a52}.card.note{background:#eef7fa;border-left:5px solid var(--acc)}
+.card.priv{background:#fff7e6;border-left:5px solid #b45309}
+.lab{font-weight:800;font-size:16px;display:block;margin-bottom:7px}
+p{margin:0 0 9px}p:last-child{margin-bottom:0}
+b{color:#000}a{color:var(--accd)}
+ul,ol{margin:0 0 4px;padding-left:20px}li{margin-bottom:6px}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:11px;text-decoration:none;color:inherit}
+.tile:hover{border-color:var(--acc);box-shadow:0 2px 14px rgba(31,111,139,.16)}
+.tile .t{font-weight:800;font-size:17px;color:#0e1115;margin-bottom:5px}
+.tile .d{color:#3b434a;font-size:14.5px}
+.tile .m{color:var(--accd);font-size:13px;font-weight:700;margin-top:8px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tiles>*{min-width:0}
+@media(max-width:700px){.tiles{grid-template-columns:1fr}}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:11px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:640px}
+th{background:#12161b;color:#fff;text-align:left;padding:9px 10px;font-size:12.5px}
+td{border-top:1px solid var(--line);padding:9px 10px;vertical-align:top}
+tr.me td{background:#eef7fa}tr.me td:first-child{border-left:5px solid var(--acc)}
+.item{background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 21px;margin-bottom:12px}
+.item .said{font-size:17px;font-weight:800;margin-bottom:10px}
+.item .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:#5b636b;font-weight:800;margin:10px 0 3px}
+.q{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 18px;margin-bottom:9px}
+.q b{display:block}
+.gb{display:inline-block;min-width:38px;text-align:center;color:#fff!important;font-weight:800;border-radius:6px;padding:3px 6px}
+.bar{height:6px;background:#e8ebef!important;border-radius:4px;margin-top:6px}.bar i{display:block;height:6px;border-radius:4px}
+.sc-hero{display:flex;gap:24px;align-items:center;background:#fff!important;border:1px solid var(--line);border-radius:11px;padding:20px 22px;margin-bottom:12px;flex-wrap:wrap}
+.sc-hero>*{min-width:0}
+.sc-g{font-size:66px;font-weight:900;line-height:1;color:#c0651a!important}
+.sc-g.after{color:#157a52!important}
+.sc-s{font-size:15px;color:#5b636b!important}.sc-s b{font-size:22px;color:#000!important}
+.sc-v{flex:1;min-width:240px;font-size:15px;color:#16191d!important}
+.sc-arrow{font-size:30px;color:#5b636b!important}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:11px}.kpis>*{min-width:0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+.kpi b{display:block;font-size:24px;color:#0e1115}.kpi span{font-size:13px;color:#5b636b}
+@media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:18px 0 34px}
+footer,footer b{color:#69717a;font-size:11.5px;line-height:1.62}
+footer b{display:block;margin-top:7px}
+@media(max-width:620px){h1{font-size:24px}table{font-size:13px}td,th{padding:7px 8px}.card,.item{padding:16px 15px}.sc-g{font-size:50px}}
+</style></head><body><header class='hh'><div class='wrap'><div class='eyebrow'>Advert mock-ups &middot; for Thursday 10 December, 2:00pm UK (Zoom)</div><h1>How your adverts would look</h1><div class='sub'>Mock-ups using photos of your own jobs. Nothing is live.</div></div></header><nav class="hb"><div class="wrap"><a href="index.html">Start here</a><a href="call2.html">&#11088; Call 10 Dec</a><a href="ad-examples.html" class="on">Ad mock-ups</a><a href="how-it-works.html">How it works</a><a href="recap-9dec.html">Recap 9 Dec</a><a href="plan.html">90-day plan</a><a href="ads.html">Ad wording</a><a href="options.html">Options</a><a href="recap.html">Recap Aug</a><a href="audit.html">The audit</a><a href="scorecard.html">Scorecard</a><a href="audit-pt2.html">Audit Pt.2</a><a href="competitors.html">Competitors</a><a href="competitors-pt2.html">Competitors Pt.2</a><a href="https://andrei170.github.io/az-scaffolding-demo/">Demo site</a></div></nav><style>
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:22px;margin-top:6px}
+.fb{background:#fff;border:1px solid #dadde1;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06);font-family:Helvetica,Arial,sans-serif;max-width:400px}
+.fb .top{display:flex;gap:10px;align-items:center;padding:12px 12px 6px}
+.fb .av{width:40px;height:40px;border-radius:50%;background:#0b3d91;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:14px;flex:none}
+.fb .pn{font-weight:700;font-size:14px;color:#050505}.fb .sp{font-size:12px;color:#65676b}
+.fb .pt{padding:4px 12px 10px;font-size:14px;color:#050505;line-height:1.4;white-space:pre-line}
+.fb .im{position:relative;aspect-ratio:4/5;background:#ccc center/cover no-repeat}
+.fb .ov{position:absolute;left:0;right:0;bottom:0;padding:14px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;font-weight:900;font-size:21px;line-height:1.15}
+.fb .ov small{display:block;font-weight:600;font-size:13px;margin-top:4px;opacity:.9}
+.fb .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:28px;display:flex;align-items:center;justify-content:center}
+.fb .dur{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:2px 7px;border-radius:4px}
+.fb .bot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;background:#f0f2f5}
+.fb .hl{font-weight:700;font-size:15px;color:#050505}.fb .ds{font-size:12px;color:#65676b}
+.fb .cta{background:#e4e6eb;border-radius:6px;padding:8px 12px;font-weight:700;font-size:14px;white-space:nowrap;color:#050505}
+.meta{font-size:13px;color:#5b636b;margin:8px 2px 0;line-height:1.45}
+.forms{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.fs{background:#fff;border:1px solid #dadde1;border-radius:16px;padding:16px;font-family:Helvetica,Arial,sans-serif;font-size:13px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.fs .st{font-size:11px;font-weight:700;color:#65676b;text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}
+.fs .fq{margin:8px 0 3px;font-weight:700;color:#050505}.fs .in{border:1px solid #ccd0d5;border-radius:6px;padding:7px 9px;color:#8a8d91;background:#f7f8fa}
+.fs .bt{margin-top:12px;background:#1877f2;color:#fff;text-align:center;border-radius:6px;padding:9px;font-weight:700}
+.mail{background:#fff;border:1px solid #dadde1;border-radius:12px;padding:16px 18px;font-size:14px;max-width:560px}
+.mail table{border-collapse:collapse;width:100%}.mail td{padding:5px 6px;border-bottom:1px solid #eef0f2;vertical-align:top}.mail td:first-child{color:#5b636b;width:38%}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;counter-reset:s}
+.flow div{background:#fff;border:2px solid #0b3d91;border-radius:12px;padding:12px;font-size:14px;line-height:1.4;position:relative}
+.flow div b{display:block;font-size:15px;margin-bottom:4px;color:#0b3d91}
+.flow div:before{counter-increment:s;content:counter(s);position:absolute;top:-12px;left:12px;background:#0b3d91;color:#fff;border-radius:50%;width:24px;height:24px;font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
+@media print{nav,.noprint{display:none!important}section{break-inside:avoid}body{font-size:12px}}
+</style><section><div class="wrap"><div class="h">Read this first</div><div class="card warn"><p>These are <b>mock-ups</b> of how your adverts would look on someone's phone, using photos of your own jobs from your website. None of them are live. We'll go through them together on <b>Thursday 10 December, 2:00pm UK (Zoom)</b>: pick the ones that sound like you and tell us what to change.</p><p>Every claim in them is something you told us or something on your website, and we'll check each one with you before anything runs: 4.7 stars from 50 Google reviews (when we checked in November), CISRS-carded team, fully insured, 10 years, based in Pontefract.</p></div></div></section><section><div class="wrap"><div class="h">What the adverts look like</div><div class="ads"><div><div style="font-weight:800;margin-bottom:8px">Domestic &middot; roof work in the new year</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">Roof, chimney or guttering work booked for the new year? &#127968;
+
+Your roofer will need a scaffold first. We're a local Pontefract firm, 4.7&#11088; from 50 Google reviews, CISRS-carded and fully insured.
+
+Tell us about the job and we'll ring you back with a price, usually within the hour.</div><div class="im" style="background-image:url(img/az-49.jpg)"><div class="play">&#9654;</div><div class="dur">0:30</div><div class="ov">Need a scaffold for roof work?<small>Local, insured, CISRS-carded</small></div></div><div class="bot"><div><div class="ds">FORM ON FACEBOOK</div><div class="hl">Get a scaffold price</div><div class="ds">Pontefract &middot; Wakefield &middot; Leeds</div></div><div class="cta">Get quote</div></div></div><div class="meta"><b>Format:</b> Video, about 30 seconds. Filmed on one of your jobs: you or a lad talking to camera.<br><b>Who sees it:</b> Shown to homeowners in Pontefract, Wakefield, Castleford, Leeds and nearby towns.</div></div><div><div style="font-weight:800;margin-bottom:8px">Domestic &middot; extensions and loft conversions</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">Building an extension or a loft conversion next year?
+
+Get the scaffold booked early so the builders aren't waiting on it. 10 years in, local to Pontefract, up when we say it'll be up.</div><div class="im" style="background-image:url(img/az-53.jpg)"><div class="ov">Extension or loft next year?<small>Book the scaffold early</small></div></div><div class="bot"><div><div class="ds">FORM ON FACEBOOK</div><div class="hl">Free site visit and price</div><div class="ds">A-Z Scaffolding, Pontefract</div></div><div class="cta">Get quote</div></div></div><div class="meta"><b>Format:</b> Photo advert. One of your extension jobs.<br><b>Who sees it:</b> Shown to homeowners in your towns who are planning building work.</div></div><div><div style="font-weight:800;margin-bottom:8px">Domestic &middot; whole house, social proof</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">&quot;[One of your Google reviews goes here, word for word]&quot;
+
+That's what our customers say. 4.7&#11088; from 50 reviews. Fully insured, CISRS-carded team.
+
+Tell us the job below and we'll come and price it.</div><div class="im" style="background-image:url(img/az-41.jpg)"><div class="ov">4.7&#11088; from 50 Google reviews<small>A-Z Scaffolding, Pontefract</small></div></div><div class="bot"><div><div class="ds">FORM ON FACEBOOK</div><div class="hl">Scaffolding you can rely on</div><div class="ds">Domestic and commercial</div></div><div class="cta">Get quote</div></div></div><div class="meta"><b>Format:</b> Photo advert. A full house you've done, with a real review in the words (we'll pick one of yours).<br><b>Who sees it:</b> Shown to homeowners, and again to people who watched the video advert.</div></div><div><div style="font-weight:800;margin-bottom:8px">Commercial &middot; builders and developers (from day 60)</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">Starting a development or a big refurb in Yorkshire?
+
+We scaffold flats, new builds and commercial sites. Fully insured, CISRS-carded team, 10 years in.
+
+Send us the site and the dates and we'll price it.</div><div class="im" style="background-image:url(img/az-48.jpg)"><div class="ov">Scaffolding for builders<small>Flats, new builds, refurbs</small></div></div><div class="bot"><div><div class="ds">FORM ON FACEBOOK</div><div class="hl">Commercial scaffolding, Yorkshire</div><div class="ds">Send your site details</div></div><div class="cta">Get quote</div></div></div><div class="meta"><b>Format:</b> Photo advert. Your block of flats job.<br><b>Who sees it:</b> Shown to builders, site managers and property firms around Yorkshire.</div></div><div><div style="font-weight:800;margin-bottom:8px">Commercial &middot; solar and plant access (from day 60)</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">Fitting solar on a warehouse roof, or need safe access to plant?
+
+We put up the access so your team can get on with the job. Fully insured, CISRS-carded.
+
+Send us the site below.</div><div class="im" style="background-image:url(img/az-45.jpg)"><div class="ov">Safe access for solar and plant<small>Commercial and industrial</small></div></div><div class="bot"><div><div class="ds">FORM ON FACEBOOK</div><div class="hl">Access for installers</div><div class="ds">Yorkshire-wide</div></div><div class="cta">Get quote</div></div></div><div class="meta"><b>Format:</b> Photo advert. Your industrial job.<br><b>Who sees it:</b> Shown to solar installers, roofers and maintenance contractors around Yorkshire.</div></div></div></div></section><section><div class="wrap"><div class="h">What happens when someone taps &quot;Get quote&quot;</div><div class="card note"><p>A short form opens inside Facebook. They never leave the app, and their name and number fill in for them, so it takes about a minute.</p></div><div class="forms"><div class='fs'><div class='st'>Screen 1 &middot; Intro</div><div class='fq' style='font-size:15px'>Get a scaffold price from A-Z Scaffolding</div><div>Takes about a minute. Adrian or the team will ring you back, usually within the hour.</div><div class='bt'>Continue</div></div><div class='fs'><div class='st'>Screen 2 &middot; The job</div><div class='fq'>Postcode of the job</div><div class='in'>e.g. WF8</div><div class='fq'>What's it for?</div><div class='in'>Roof &middot; Chimney &middot; Extension &middot; New build &middot; Commercial &middot; Other</div><div class='fq'>How high?</div><div class='in'>1 storey &middot; 2 storeys &middot; 3+</div></div><div class='fs'><div class='st'>Screen 3 &middot; When</div><div class='fq'>When does it need to go up?</div><div class='in'>This month &middot; Next month &middot; Just pricing</div><div class='fq'>Roughly how long for?</div><div class='in'>Under 2 weeks &middot; 2 to 6 weeks &middot; Longer</div><div class='fq'>Photo of the building (optional)</div><div class='in'>Upload</div></div><div class='fs'><div class='st'>Screen 4 &middot; Contact</div><div class='fq'>Name</div><div class='in'>Filled in from Facebook</div><div class='fq'>Phone number</div><div class='in'>Filled in from Facebook</div><div class='bt'>Send</div></div><div class='fs'><div class='st'>Screen 5 &middot; Thank you</div><div class='fq' style='font-size:15px'>Thanks, that's with us.</div><div>We'll ring you back, usually within the hour. Want to see our work first? <u>a-zscaffoldingltd.co.uk</u></div><div class='bt'>View website</div></div></div></div></section><section><div class="wrap"><div class="h">What lands with you</div><div class="card "><p>Every enquiry comes straight to your email (and a text), within seconds. You ring them back like you do now. Here's the layout, with made-up details:</p></div><div class='mail'><div style='font-size:12px;color:#5b636b'>To: adrian@a-zscaffoldingltd.co.uk &middot; also as a text to your phone</div><div style='font-weight:800;font-size:16px;margin:6px 0 10px'>New scaffold enquiry: WF8, roof work</div><table><tr><td>Name</td><td>Sarah (made-up example)</td></tr><tr><td>Phone</td><td>07700 900000 (example)</td></tr><tr><td>Postcode</td><td>WF8</td></tr><tr><td>Job</td><td>Roof</td></tr><tr><td>Height</td><td>2 storeys</td></tr><tr><td>When</td><td>Next month</td></tr><tr><td>How long</td><td>2 to 6 weeks</td></tr><tr><td>Photo</td><td>Attached</td></tr><tr><td>Came from</td><td>Advert 1, roof work video</td></tr></table></div><div class="card note"><p>Only you get it. It isn't shared with other scaffolders or sold on, unlike Bark.</p></div></div></section><footer><div class='wrap'>Prepared by Andrei Givero &middot; AG1 Consulting &middot; 9 December 2026, after our call with Adrian Clegg at A-Z Scaffolding Services Ltd, for our next call on Thursday 10 December, 2:00pm UK (Zoom).<b>&#9888; Anything in quotation marks is what Adrian told us on our call of 9 December 2026 (from the call recording). His figures have not been checked by us.</b><b>&#9888; The money examples use Adrian's own figures and are illustrations, not a forecast. The only promise we make is the one written on the Options page.</b></div></footer></body></html>
