@@ -1,0 +1,109 @@
+<!doctype html><html lang='en-GB'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta name='robots' content='noindex,nofollow,noarchive,nosnippet'><title>Your Adverts &middot; A-Z Scaffolding</title><style>
+:root{--bg:#f4f5f7;--line:#dfe3e8;--ink:#16191d;--acc:#1f6f8b;--accd:#15536a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px}
+header.hh{background:linear-gradient(145deg,#10161b,#1d2a33 55%,#1f5a70);padding:30px 0 26px}
+header.hh *{color:#fff}
+.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#9fd6ea;font-weight:700}
+h1{font-size:30px;line-height:1.22;margin:8px 0 10px;letter-spacing:-.4px}
+.sub{color:#e3e6ea;font-size:14.5px}
+nav.hb{background:#0e1115;position:sticky;top:0;z-index:9;overflow-x:auto}
+nav.hb .wrap{display:flex;gap:2px;padding:0 16px}
+nav.hb a{color:#c2c8ce;text-decoration:none;font-size:13.5px;font-weight:600;padding:12px 11px;white-space:nowrap;border-bottom:3px solid transparent}
+nav.hb a:hover{color:#fff}
+nav.hb a.on{color:#fff;border-bottom-color:#9fd6ea}
+section{padding:24px 0}
+.h{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#5b636b;font-weight:800;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:19px 21px;margin-bottom:11px}
+.card.bad{border-left:5px solid #b02a20}.card.warn{border-left:5px solid #c7971a}
+.card.good{border-left:5px solid #157a52}.card.note{background:#eef7fa;border-left:5px solid var(--acc)}
+.card.priv{background:#fff7e6;border-left:5px solid #b45309}
+.lab{font-weight:800;font-size:16px;display:block;margin-bottom:7px}
+p{margin:0 0 9px}p:last-child{margin-bottom:0}
+b{color:#000}a{color:var(--accd)}
+ul,ol{margin:0 0 4px;padding-left:20px}li{margin-bottom:6px}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:11px;text-decoration:none;color:inherit}
+.tile:hover{border-color:var(--acc);box-shadow:0 2px 14px rgba(31,111,139,.16)}
+.tile .t{font-weight:800;font-size:17px;color:#0e1115;margin-bottom:5px}
+.tile .d{color:#3b434a;font-size:14.5px}
+.tile .m{color:var(--accd);font-size:13px;font-weight:700;margin-top:8px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tiles>*{min-width:0}
+@media(max-width:700px){.tiles{grid-template-columns:1fr}}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:11px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:640px}
+th{background:#12161b;color:#fff;text-align:left;padding:9px 10px;font-size:12.5px}
+td{border-top:1px solid var(--line);padding:9px 10px;vertical-align:top}
+tr.me td{background:#eef7fa}tr.me td:first-child{border-left:5px solid var(--acc)}
+.item{background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 21px;margin-bottom:12px}
+.item .said{font-size:17px;font-weight:800;margin-bottom:10px}
+.item .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:#5b636b;font-weight:800;margin:10px 0 3px}
+.q{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 18px;margin-bottom:9px}
+.q b{display:block}
+.gb{display:inline-block;min-width:38px;text-align:center;color:#fff!important;font-weight:800;border-radius:6px;padding:3px 6px}
+.bar{height:6px;background:#e8ebef!important;border-radius:4px;margin-top:6px}.bar i{display:block;height:6px;border-radius:4px}
+.sc-hero{display:flex;gap:24px;align-items:center;background:#fff!important;border:1px solid var(--line);border-radius:11px;padding:20px 22px;margin-bottom:12px;flex-wrap:wrap}
+.sc-hero>*{min-width:0}
+.sc-g{font-size:66px;font-weight:900;line-height:1;color:#c0651a!important}
+.sc-g.after{color:#157a52!important}
+.sc-s{font-size:15px;color:#5b636b!important}.sc-s b{font-size:22px;color:#000!important}
+.sc-v{flex:1;min-width:240px;font-size:15px;color:#16191d!important}
+.sc-arrow{font-size:30px;color:#5b636b!important}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:11px}.kpis>*{min-width:0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+.kpi b{display:block;font-size:24px;color:#0e1115}.kpi span{font-size:13px;color:#5b636b}
+@media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:18px 0 34px}
+footer,footer b{color:#69717a;font-size:11.5px;line-height:1.62}
+footer b{display:block;margin-top:7px}
+@media(max-width:620px){h1{font-size:24px}table{font-size:13px}td,th{padding:7px 8px}.card,.item{padding:16px 15px}.sc-g{font-size:50px}}
+</style></head><body><header class='hh'><div class='wrap'><div class='eyebrow'>Advert mock-ups &middot; 16 December 2026</div><h1>Your adverts, made from your own job photos</h1><div class='sub'>Built from the pictures you sent us. Nothing is live.</div></div></header><nav class="hb"><div class="wrap"><a href="your-ads.html" class="on">&#11088; Your adverts</a><a href="index.html" class="on">Start here</a><a href="call2.html">&#11088; Call 10 Dec</a><a href="ad-examples.html">Ad mock-ups</a><a href="how-it-works.html">How it works</a><a href="model.html">The numbers</a><a href="area.html">Your area</a><a href="recap-9dec.html">Recap 9 Dec</a><a href="plan.html">90-day plan</a><a href="ads.html">Ad wording</a><a href="options.html">Options</a><a href="recap.html">Recap Aug</a><a href="audit.html">The audit</a><a href="scorecard.html">Scorecard</a><a href="audit-pt2.html">Audit Pt.2</a><a href="competitors.html">Competitors</a><a href="competitors-pt2.html">Competitors Pt.2</a><a href="https://andrei170.github.io/az-scaffolding-demo/">Demo site</a></div></nav><style>
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:22px;margin-top:6px}
+.fb{background:#fff;border:1px solid #dadde1;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06);font-family:Helvetica,Arial,sans-serif;max-width:400px}
+.fb .top{display:flex;gap:10px;align-items:center;padding:12px 12px 6px}
+.fb .av{width:40px;height:40px;border-radius:50%;background:#000;color:#29abe2;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+.fb .pn{font-weight:700;font-size:14px;color:#050505}.fb .sp{font-size:12px;color:#65676b}
+.fb .pt{padding:4px 12px 10px;font-size:14px;color:#050505;line-height:1.4;white-space:pre-line}
+.fb img{display:block;width:100%}
+.fb .bot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;background:#f0f2f5}
+.fb .hl{font-weight:700;font-size:15px;color:#050505}.fb .ds{font-size:12px;color:#65676b}
+.fb .cta{background:#e4e6eb;border-radius:6px;padding:8px 12px;font-weight:700;font-size:14px;white-space:nowrap;color:#050505}
+.fb .cta.wa{background:#25d366;color:#fff}
+.meta{font-size:13px;color:#5b636b;margin:8px 2px 0;line-height:1.45}
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.stories img{width:100%;border-radius:14px;display:block;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;counter-reset:s}
+.flow div{background:#fff;border:2px solid #29abe2;border-radius:12px;padding:12px;font-size:14px;line-height:1.4;position:relative}
+.flow div b{display:block;font-size:15px;margin-bottom:4px}
+.flow div:before{counter-increment:s;content:counter(s);position:absolute;top:-12px;left:12px;background:#29abe2;color:#fff;border-radius:50%;width:24px;height:24px;font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
+</style><section><div class="wrap"><div class="h">Read this first</div><div class="card warn"><p>These are <b>mock-ups</b> built from the photos of your own jobs that you sent us on WhatsApp. None of them are live. Have a look, tell us which ones sound like you, and what you'd change.</p><p>Every claim in them is something you told us: 4.7 stars from 50 Google reviews, CISRS carded, fully insured, prices within the hour, and 50 miles around Pontefract. We left out any job addresses and any other firm's signs.</p></div></div></section><section><div class="wrap"><div class="h">How the enquiries reach you</div><div class="card note"><p>You said you'd rather people rang you, then WhatsApp, then a text. So these adverts don't use a Facebook form. The button either rings your mobile or opens a WhatsApp chat with you.</p></div><div class="flow"><div><b>They see the advert</b>On Facebook or Instagram, in your area.</div><div><b>They tap the button</b>&quot;Call now&quot; rings 07825 511971. &quot;Send WhatsApp message&quot; opens a chat with you.</div><div><b>They send a photo</b>Most people will send a picture of the house, so you can price it.</div><div><b>You reply</b>Within the hour, like you do now.</div></div></div></section><section><div class="wrap"><div class="h">Your adverts, as they'd look in the feed</div><div class="ads"><div><div style="font-weight:800;margin-bottom:8px">Homeowners with roof work coming up</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">Roof, chimney or guttering work coming up? &#127968;
+
+Your roofer will need a scaffold first. We're local to Pontefract, 4.7&#11088; from 50 Google reviews, CISRS carded and fully insured.
+
+Send us a photo of the house on WhatsApp and we'll get you a price within the hour.</div><img src="ads-v2/1-roof-feed.jpg" alt="Draft advert" loading="lazy"><div class="bot"><div><div class="hl">Need a scaffold for roof work?</div><div class="ds">Price within the hour</div></div><div class="cta wa">Send WhatsApp message</div></div></div><div class="meta"><b>Who sees it:</b> Homeowners in Pontefract, Wakefield, Selby and the towns around them.</div></div><div><div style="font-weight:800;margin-bottom:8px">Homeowners planning an extension or loft</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">Got an extension or a loft conversion on the way?
+
+Book the scaffold early so your builders aren't left waiting on it. Local, CISRS carded, fully insured.
+
+Give us a ring or drop us a WhatsApp.</div><img src="ads-v2/2-extension-feed.jpg" alt="Draft advert" loading="lazy"><div class="bot"><div><div class="hl">Extension on the way?</div><div class="ds">Book the scaffold early</div></div><div class="cta">Call now</div></div></div><div class="meta"><b>Who sees it:</b> Homeowners in your area who are planning building work.</div></div><div><div style="font-weight:800;margin-bottom:8px">Trust advert, your reviews</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">Rated 4.7&#11088; from 50 Google reviews.
+
+Local scaffolders covering 50 miles around Pontefract. Domestic, commercial and industrial. CISRS carded and fully insured.
+
+Call or WhatsApp us and we'll price your job within the hour.</div><img src="ads-v2/3-reviews-feed.jpg" alt="Draft advert" loading="lazy"><div class="bot"><div><div class="hl">4.7&#11088; from 50 Google reviews</div><div class="ds">A-Z Scaffolding, Pontefract</div></div><div class="cta">Call now</div></div></div><div class="meta"><b>Who sees it:</b> Homeowners, and again to people who saw one of the other adverts.</div></div><div><div style="font-weight:800;margin-bottom:8px">Solar panels and roof access</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">Solar panels going on? &#9728;&#65039;
+
+Your installers need safe access first. We scaffold houses and commercial roofs, CISRS carded and fully insured.
+
+Send us the postcode and a photo on WhatsApp for a price within the hour.</div><img src="ads-v2/4-solar-feed.jpg" alt="Draft advert" loading="lazy"><div class="bot"><div><div class="hl">Scaffolding for solar fits</div><div class="ds">Houses and commercial roofs</div></div><div class="cta wa">Send WhatsApp message</div></div></div><div class="meta"><b>Who sees it:</b> Homeowners getting solar fitted, and local solar installers.</div></div><div><div style="font-weight:800;margin-bottom:8px">Commercial: shops, offices, roadside jobs</div><div class="fb"><div class="top"><div class="av">A-Z</div><div><div class="pn">A-Z Scaffolding Services Ltd</div><div class="sp">Sponsored &middot; &#127760;</div></div></div><div class="pt">Commercial scaffolding, sorted.
+
+Shopfronts, offices and roadside jobs, with the barriers and signage done properly. CISRS carded and fully insured.
+
+Tell us the site and we'll price it within the hour.</div><img src="ads-v2/5-commercial-feed.jpg" alt="Draft advert" loading="lazy"><div class="bot"><div><div class="hl">Commercial scaffolding</div><div class="ds">Pontefract and 50 miles around</div></div><div class="cta">Call now</div></div></div><div class="meta"><b>Who sees it:</b> Builders, shop owners and property managers within 50 miles.</div></div></div></div></section><section><div class="wrap"><div class="h">The same adverts, full screen on Stories and Reels</div><div class="card note"><p>Most people scroll Stories and Reels on their phone, so each advert also gets a full-screen version with the same words and photo.</p></div><div class="stories"><img src="ads-v2/1-roof-story.jpg" alt="Draft story advert" loading="lazy"><img src="ads-v2/2-extension-story.jpg" alt="Draft story advert" loading="lazy"><img src="ads-v2/3-reviews-story.jpg" alt="Draft story advert" loading="lazy"><img src="ads-v2/4-solar-story.jpg" alt="Draft story advert" loading="lazy"><img src="ads-v2/5-commercial-story.jpg" alt="Draft story advert" loading="lazy"></div></div></section><section><div class="wrap"><div class="h">Next</div><div class="card "><p>Once you've filmed your clips, the video versions use the same messages. Photo adverts like these can run alongside them from day one.</p></div></div></section><footer><div class="wrap">Prepared by Andrei Givero &middot; AG1 Consulting &middot; 10 November 2026, for our second call with
+Adrian Clegg at A-Z Scaffolding Services Ltd on Wednesday 11 November 2026, 10:00am UK.
+<b>&#9888; This is a discussion document, not a proposal, and nothing on it is priced.</b>
+<b>&#9888; Anything in quotation marks is what Adrian told us on our call of 25 August 2026 (from the call recording). His
+figures have not been checked by us.</b>
+<b>&#9888; Websites and Google Maps were read on 10 November 2026 and describe what was on those pages, in their page code and in
+the Maps results that day. Sites and rankings change, and Maps results differ by device and location. A term missing from a
+site means it was not published there, not that a firm does not hold it. We contacted nobody.</b>
+<b>&#9888; The demo site is a demonstration only. Nothing in this pack promises an enquiry volume, cost, ranking, job count or revenue.</b>
+</div></footer></body></html>
